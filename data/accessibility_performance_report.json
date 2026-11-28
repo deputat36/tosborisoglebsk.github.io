@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:06:46.297Z",
+  "generated_at": "2026-11-28T18:47:41.116Z",
   "budgets": {
     "css_file_bytes": 256000,
     "js_file_bytes": 256000,
@@ -9,8 +9,8 @@
     "total_js_bytes": 1536000
   },
   "summary": {
-    "html_pages": 1508,
-    "public_pages": 1441,
+    "html_pages": 1509,
+    "public_pages": 1442,
     "pages_with_issues": 0,
     "issue_counts": {},
     "issue_severity": {

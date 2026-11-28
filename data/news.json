@@ -1,5 +1,41 @@
 [
   {
+    "id": "vk-238997964-1004",
+    "status": "published",
+    "date": "2026-11-28",
+    "published_at": "2026-11-28T12:20:03.000Z",
+    "category": "Новости ТОС БГО",
+    "title": "Публикация сообщества ТОС БГО",
+    "lead": "Материалы сообщества ВКонтакте. Публикация ТОС БГО: сохранены дата, текст автора, доступные вложения и ссылка на исходную запись.",
+    "text": [
+      "Материалы опубликованы в сообществе ТОС БГО."
+    ],
+    "source": "ВКонтакте",
+    "source_url": "https://vk.com/wall-238997964_1004",
+    "image": "",
+    "images": [],
+    "attachments": [
+      {
+        "type": "video",
+        "title": "Clip by @tosbgo",
+        "url": "https://vk.com/video-238997964_456239061",
+        "player": "",
+        "preview": "https://sun9-39.userapi.com/impg/aHmjMn_IHPcpKm4cAn05reBeO0ONmYMnwF3dPQ/JqPDHxQsiTA.jpg?size=800x450&quality=95&keep_aspect_ratio=1&background=000000&sign=a7dccf6f80fadf9d40010e4b9d85b5ae&c_uniq_tag=DOmTIhm6E9shCsCULt-uHVZ0X-NkD7W57XA2Oyy3HNs&type=video_thumb"
+      }
+    ],
+    "reposts": [],
+    "tos_slug": "",
+    "external": true,
+    "imported_from": "vk",
+    "content_origin": "editorial",
+    "vk_owner_id": -238997964,
+    "vk_post_id": 1004,
+    "vk_edited": 0,
+    "source_unavailable": false,
+    "unavailable_only": false,
+    "imported_at": "2026-11-28T18:47:34.101Z"
+  },
+  {
     "id": "vk-238997964-1003",
     "status": "published",
     "date": "2026-11-27",
@@ -11773,7 +11809,7 @@
       {
         "type": "document",
         "title": "ФГОС СОО НОВЫЙ.pdf",
-        "url": "https://vk.com/doc71478092_708552121?hash=zCYTaPZDynuqnzCeRUfiJlV2AJ6YJcEurmsjPGRS49k&api=1&no_preview=1",
+        "url": "https://vk.com/doc71478092_708552121?hash=yzXpKf8kENSO0149q3lNScqLq0iZDei9IV7K0z5QA4L&api=1&no_preview=1",
         "extension": "pdf",
         "size": 8774804
       }
@@ -56561,7 +56597,7 @@
       {
         "type": "document",
         "title": "Методические рекомендации по заключению договоров.docx",
-        "url": "https://vk.com/doc28462684_702700998?hash=Ve61lJxOftjeBzs2R4ctnPRHzXrR3BCqkStyv2giYLs&api=1&no_preview=1",
+        "url": "https://vk.com/doc28462684_702700998?hash=nKxmgHRN9as1X0PkhZxCkNthZKnZZNS2wclScYo5BAk&api=1&no_preview=1",
         "extension": "docx",
         "size": 20301
       }

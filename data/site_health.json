@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:06:47.023Z",
+  "generated_at": "2026-11-28T18:47:41.857Z",
   "site_url": "https://tosborisoglebsk.ru",
   "health_score": 0,
   "score_breakdown": {
@@ -54,8 +54,8 @@
     "average_score": 79
   },
   "pages": {
-    "total": 1506,
-    "public": 1441,
+    "total": 1507,
+    "public": 1442,
     "noindex": 65,
     "seo_warnings_count": 0,
     "broken_internal_links_count": 0
@@ -194,12 +194,12 @@
     {
       "level": "good",
       "area": "Техническая база",
-      "finding": "Собрано 1506 HTML-страниц, из них 1441 публичных и 65 служебных."
+      "finding": "Собрано 1507 HTML-страниц, из них 1442 публичных и 65 служебных."
     },
     {
       "level": "good",
       "area": "Навигационная целостность",
-      "finding": "HTTP-проверка прошла: 1431 страниц, 26656 внутренних переходов, 3262 уникальных целей, ошибок — 0."
+      "finding": "HTTP-проверка прошла: 1432 страниц, 26671 внутренних переходов, 3264 уникальных целей, ошибок — 0."
     },
     {
       "level": "good",
@@ -336,17 +336,17 @@
     }
   },
   "technical_integrity": {
-    "generated_at": "2026-11-28T10:06:55.338Z",
+    "generated_at": "2026-11-28T18:47:49.512Z",
     "status": "passed",
     "status_label": "Проверка пройдена",
     "method": "Локальный HTTP-обход текущей сгенерированной версии",
     "report_url": "/data/public_link_integrity.json",
-    "pages_indexed": 1431,
-    "pages_checked": 1431,
-    "links_discovered": 37907,
-    "internal_links_checked": 26656,
-    "unique_internal_targets": 3262,
-    "external_links_ignored": 7129,
+    "pages_indexed": 1432,
+    "pages_checked": 1432,
+    "links_discovered": 37928,
+    "internal_links_checked": 26671,
+    "unique_internal_targets": 3264,
+    "external_links_ignored": 7132,
     "protocol_links_ignored": 41,
     "failed": 0,
     "automation": {
@@ -396,9 +396,9 @@
     "validation_context": {
       "source": "github_actions",
       "workflow": "Update VK news",
-      "run_id": "46133521087",
-      "run_number": "723",
-      "commit_sha": "a603d3ac8b297ce65d2838580f65cc234dc388fd"
+      "run_id": "46177688105",
+      "run_number": "724",
+      "commit_sha": "8fa1c74d71350181e9d3395d851de2dee76ee3ef"
     },
     "confirms": [
       "индексируемые страницы текущей сборки открываются по локальному HTTP",
