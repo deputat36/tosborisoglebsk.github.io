@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:23:24.425Z",
+  "generated_at": "2026-11-29T08:33:27.269Z",
   "site_url": "https://tosborisoglebsk.ru",
   "health_score": 0,
   "score_breakdown": {
@@ -336,7 +336,7 @@
     }
   },
   "technical_integrity": {
-    "generated_at": "2026-11-29T00:23:31.101Z",
+    "generated_at": "2026-11-29T08:33:33.060Z",
     "status": "passed",
     "status_label": "Проверка пройдена",
     "method": "Локальный HTTP-обход текущей сгенерированной версии",
@@ -396,9 +396,9 @@
     "validation_context": {
       "source": "github_actions",
       "workflow": "Update VK news",
-      "run_id": "46206077018",
-      "run_number": "725",
-      "commit_sha": "2c1f22eabea588ab25af935512f7215e114d9900"
+      "run_id": "46243099794",
+      "run_number": "726",
+      "commit_sha": "b196efb34752ffbeb48f297d5793eab88e828e2c"
     },
     "confirms": [
       "индексируемые страницы текущей сборки открываются по локальному HTTP",

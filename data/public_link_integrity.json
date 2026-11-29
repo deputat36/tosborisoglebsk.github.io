@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T00:23:31.101Z",
+  "generated_at": "2026-11-29T08:33:33.060Z",
   "base_url": "http://127.0.0.1:4173",
   "concurrency": 8,
   "pages_indexed": 1432,
@@ -16,122 +16,122 @@
     {
       "route": "/chairperson/first-30-days/index.html",
       "status": 200,
-      "duration_ms": 1037,
+      "duration_ms": 1024,
       "bytes": 10359
     },
     {
       "route": "/action-routes/index.html",
       "status": 200,
-      "duration_ms": 41,
+      "duration_ms": 38,
       "bytes": 11056
     },
     {
-      "route": "/chairperson/documents/index.html",
+      "route": "/chairperson/action-routes/index.html",
       "status": 200,
-      "duration_ms": 20,
-      "bytes": 14177
+      "duration_ms": 22,
+      "bytes": 18440
     },
     {
       "route": "/chairperson/conflicts/index.html",
       "status": 200,
-      "duration_ms": 19,
+      "duration_ms": 18,
       "bytes": 10644
     },
     {
       "route": "/campaign/index.html",
       "status": 200,
-      "duration_ms": 18,
+      "duration_ms": 17,
       "bytes": 11759
     },
     {
-      "route": "/chairperson/action-routes/index.html",
+      "route": "/chairperson/documents/index.html",
       "status": 200,
-      "duration_ms": 18,
-      "bytes": 18440
+      "duration_ms": 17,
+      "bytes": 14177
     },
     {
       "route": "/calendar/index.html",
       "status": 200,
-      "duration_ms": 17,
-      "bytes": 25409
-    },
-    {
-      "route": "/calendar/action-routes/index.html",
-      "status": 200,
       "duration_ms": 16,
-      "bytes": 18279
+      "bytes": 25409
     },
     {
       "route": "/chairperson/index.html",
       "status": 200,
-      "duration_ms": 14,
+      "duration_ms": 16,
       "bytes": 26308
     },
     {
-      "route": "/news/vk-238997964-955/index.html",
+      "route": "/calendar/action-routes/index.html",
       "status": 200,
-      "duration_ms": 13,
-      "bytes": 15371
-    },
-    {
-      "route": "/news/vk-238997964-267/index.html",
-      "status": 200,
-      "duration_ms": 12,
-      "bytes": 14775
-    },
-    {
-      "route": "/news/vk-238997964-271/index.html",
-      "status": 200,
-      "duration_ms": 12,
-      "bytes": 21238
-    },
-    {
-      "route": "/create-tos/index.html",
-      "status": 200,
-      "duration_ms": 11,
-      "bytes": 23404
-    },
-    {
-      "route": "/documents/templates/create-territory/index.html",
-      "status": 200,
-      "duration_ms": 11,
-      "bytes": 7532
+      "duration_ms": 15,
+      "bytes": 18279
     },
     {
       "route": "/news/vk-238997964-270/index.html",
       "status": 200,
-      "duration_ms": 11,
+      "duration_ms": 15,
       "bytes": 21334
     },
     {
-      "route": "/news/vk-238997964-273/index.html",
+      "route": "/news/vk-238997964-271/index.html",
       "status": 200,
-      "duration_ms": 11,
-      "bytes": 11848
+      "duration_ms": 14,
+      "bytes": 21238
     },
     {
-      "route": "/news/vk-238997964-951/index.html",
+      "route": "/news/vk-238997964-920/index.html",
       "status": 200,
-      "duration_ms": 11,
-      "bytes": 13868
+      "duration_ms": 14,
+      "bytes": 12646
     },
     {
-      "route": "/news/vk-238997964-952/index.html",
+      "route": "/news/chkalovec-russkie-tradicii-2023/index.html",
       "status": 200,
-      "duration_ms": 11,
-      "bytes": 16112
+      "duration_ms": 13,
+      "bytes": 10634
     },
     {
-      "route": "/news/vk-238997964-953/index.html",
+      "route": "/news/vk-238997964-275/index.html",
       "status": 200,
-      "duration_ms": 11,
-      "bytes": 10440
+      "duration_ms": 13,
+      "bytes": 9501
     },
     {
-      "route": "/news/vk-238997964-954/index.html",
+      "route": "/news/vk-238997964-921/index.html",
       "status": 200,
-      "duration_ms": 11,
-      "bytes": 9871
+      "duration_ms": 13,
+      "bytes": 12017
+    },
+    {
+      "route": "/news/vk-238997964-922/index.html",
+      "status": 200,
+      "duration_ms": 13,
+      "bytes": 17645
+    },
+    {
+      "route": "/chairperson/meeting/index.html",
+      "status": 200,
+      "duration_ms": 12,
+      "bytes": 10629
+    },
+    {
+      "route": "/documents/templates/meeting-protocol/index.html",
+      "status": 200,
+      "duration_ms": 12,
+      "bytes": 8774
+    },
+    {
+      "route": "/news/vk-238997964-27/index.html",
+      "status": 200,
+      "duration_ms": 12,
+      "bytes": 17820
+    },
+    {
+      "route": "/news/vk-238997964-272/index.html",
+      "status": 200,
+      "duration_ms": 12,
+      "bytes": 20165
     }
   ]
 }
