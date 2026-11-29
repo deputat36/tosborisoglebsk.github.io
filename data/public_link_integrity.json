@@ -1,137 +1,137 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:38:02.740Z",
+  "generated_at": "2026-11-29T23:55:41.029Z",
   "base_url": "http://127.0.0.1:4173",
   "concurrency": 8,
   "pages_indexed": 1432,
   "pages_checked": 1432,
-  "links_discovered": 37928,
-  "internal_links_checked": 26671,
+  "links_discovered": 37916,
+  "internal_links_checked": 26670,
   "unique_internal_targets": 3264,
-  "external_links_ignored": 7132,
+  "external_links_ignored": 7122,
   "protocol_links_ignored": 41,
   "failed": 0,
   "failures": [],
   "slowest_pages": [
     {
+      "route": "/documents/templates/project-schedule/index.html",
+      "status": 200,
+      "duration_ms": 1045,
+      "bytes": 17871
+    },
+    {
       "route": "/chairperson/first-30-days/index.html",
       "status": 200,
-      "duration_ms": 1064,
+      "duration_ms": 1030,
       "bytes": 10359
     },
     {
       "route": "/action-routes/index.html",
       "status": 200,
-      "duration_ms": 50,
+      "duration_ms": 47,
       "bytes": 11056
-    },
-    {
-      "route": "/calendar/action-routes/index.html",
-      "status": 200,
-      "duration_ms": 24,
-      "bytes": 18279
     },
     {
       "route": "/chairperson/action-routes/index.html",
       "status": 200,
-      "duration_ms": 24,
+      "duration_ms": 27,
       "bytes": 18440
     },
     {
-      "route": "/chairperson/documents/index.html",
+      "route": "/calendar/action-routes/index.html",
       "status": 200,
-      "duration_ms": 24,
-      "bytes": 14177
-    },
-    {
-      "route": "/calendar/index.html",
-      "status": 200,
-      "duration_ms": 21,
-      "bytes": 25409
-    },
-    {
-      "route": "/chairperson/conflicts/index.html",
-      "status": 200,
-      "duration_ms": 21,
-      "bytes": 10644
+      "duration_ms": 26,
+      "bytes": 18279
     },
     {
       "route": "/campaign/index.html",
       "status": 200,
-      "duration_ms": 19,
+      "duration_ms": 26,
       "bytes": 11759
     },
     {
-      "route": "/news/vk-238997964-89/index.html",
+      "route": "/chairperson/conflicts/index.html",
       "status": 200,
-      "duration_ms": 17,
-      "bytes": 9835
+      "duration_ms": 24,
+      "bytes": 10644
     },
     {
-      "route": "/news/vk-238997964-890/index.html",
+      "route": "/calendar/index.html",
       "status": 200,
-      "duration_ms": 17,
-      "bytes": 29205
+      "duration_ms": 22,
+      "bytes": 25409
     },
     {
-      "route": "/news/vk-238997964-1001/index.html",
+      "route": "/chairperson/documents/index.html",
       "status": 200,
-      "duration_ms": 16,
-      "bytes": 9639
-    },
-    {
-      "route": "/news/vk-238997964-889/index.html",
-      "status": 200,
-      "duration_ms": 16,
-      "bytes": 13870
-    },
-    {
-      "route": "/chairperson/meeting/index.html",
-      "status": 200,
-      "duration_ms": 14,
-      "bytes": 10629
-    },
-    {
-      "route": "/documents/templates/project-problem/index.html",
-      "status": 200,
-      "duration_ms": 14,
-      "bytes": 12190
-    },
-    {
-      "route": "/documents/templates/tos-creation-checklist/index.html",
-      "status": 200,
-      "duration_ms": 14,
-      "bytes": 5777
-    },
-    {
-      "route": "/news/vk-238997964-891/index.html",
-      "status": 200,
-      "duration_ms": 14,
-      "bytes": 14782
-    },
-    {
-      "route": "/news/vk-238997964-892/index.html",
-      "status": 200,
-      "duration_ms": 14,
-      "bytes": 20298
+      "duration_ms": 22,
+      "bytes": 14177
     },
     {
       "route": "/chairperson/index.html",
       "status": 200,
-      "duration_ms": 13,
+      "duration_ms": 14,
       "bytes": 26308
     },
     {
-      "route": "/create-tos/index.html",
+      "route": "/news/vk-238997964-87/index.html",
       "status": 200,
       "duration_ms": 13,
-      "bytes": 23404
+      "bytes": 9753
     },
     {
-      "route": "/documents/templates/resident-appeals-register/index.html",
+      "route": "/chairperson/learning/index.html",
       "status": 200,
       "duration_ms": 12,
-      "bytes": 11793
+      "bytes": 9980
+    },
+    {
+      "route": "/news/vk-238997964-866/index.html",
+      "status": 200,
+      "duration_ms": 12,
+      "bytes": 13777
+    },
+    {
+      "route": "/news/vk-238997964-869/index.html",
+      "status": 200,
+      "duration_ms": 12,
+      "bytes": 11402
+    },
+    {
+      "route": "/news/vk-238997964-865/index.html",
+      "status": 200,
+      "duration_ms": 11,
+      "bytes": 19080
+    },
+    {
+      "route": "/news/vk-238997964-867/index.html",
+      "status": 200,
+      "duration_ms": 11,
+      "bytes": 12520
+    },
+    {
+      "route": "/news/vk-238997964-868/index.html",
+      "status": 200,
+      "duration_ms": 11,
+      "bytes": 11537
+    },
+    {
+      "route": "/contacts/index.html",
+      "status": 200,
+      "duration_ms": 10,
+      "bytes": 24304
+    },
+    {
+      "route": "/documents/templates/project-problem/index.html",
+      "status": 200,
+      "duration_ms": 10,
+      "bytes": 12190
+    },
+    {
+      "route": "/news/chkalovec-cvetik-semicvetik-2022/index.html",
+      "status": 200,
+      "duration_ms": 10,
+      "bytes": 10260
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:37:55.720Z",
+  "generated_at": "2026-11-29T23:55:34.539Z",
   "site_url": "https://tosborisoglebsk.ru",
   "health_score": 0,
   "score_breakdown": {
@@ -199,7 +199,7 @@
     {
       "level": "good",
       "area": "Навигационная целостность",
-      "finding": "HTTP-проверка прошла: 1432 страниц, 26671 внутренних переходов, 3264 уникальных целей, ошибок — 0."
+      "finding": "HTTP-проверка прошла: 1432 страниц, 26670 внутренних переходов, 3264 уникальных целей, ошибок — 0."
     },
     {
       "level": "good",
@@ -336,17 +336,17 @@
     }
   },
   "technical_integrity": {
-    "generated_at": "2026-11-29T17:38:02.740Z",
+    "generated_at": "2026-11-29T23:55:41.029Z",
     "status": "passed",
     "status_label": "Проверка пройдена",
     "method": "Локальный HTTP-обход текущей сгенерированной версии",
     "report_url": "/data/public_link_integrity.json",
     "pages_indexed": 1432,
     "pages_checked": 1432,
-    "links_discovered": 37928,
-    "internal_links_checked": 26671,
+    "links_discovered": 37916,
+    "internal_links_checked": 26670,
     "unique_internal_targets": 3264,
-    "external_links_ignored": 7132,
+    "external_links_ignored": 7122,
     "protocol_links_ignored": 41,
     "failed": 0,
     "automation": {
@@ -396,9 +396,9 @@
     "validation_context": {
       "source": "github_actions",
       "workflow": "Update VK news",
-      "run_id": "46290593211",
-      "run_number": "727",
-      "commit_sha": "fa872ea547017a6b5e147b4667399900b18fd794"
+      "run_id": "46325839778",
+      "run_number": "728",
+      "commit_sha": "358d8dac0306781a51cacdc10b768760f39fba55"
     },
     "confirms": [
       "индексируемые страницы текущей сборки открываются по локальному HTTP",
