@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T10:36:59.245Z",
+  "generated_at": "2026-12-02T08:41:53.658Z",
   "base_url": "http://127.0.0.1:4173",
   "concurrency": 8,
   "pages_indexed": 1432,
@@ -14,124 +14,124 @@
   "failures": [],
   "slowest_pages": [
     {
+      "route": "/news/send-news-makashevka-2026/index.html",
+      "status": 200,
+      "duration_ms": 1056,
+      "bytes": 9118
+    },
+    {
       "route": "/chairperson/first-30-days/index.html",
       "status": 200,
-      "duration_ms": 1014,
+      "duration_ms": 1034,
       "bytes": 10359
+    },
+    {
+      "route": "/tos/index.html",
+      "status": 200,
+      "duration_ms": 1033,
+      "bytes": 16776
     },
     {
       "route": "/action-routes/index.html",
       "status": 200,
-      "duration_ms": 40,
+      "duration_ms": 51,
       "bytes": 11056
     },
     {
       "route": "/chairperson/documents/index.html",
       "status": 200,
-      "duration_ms": 21,
+      "duration_ms": 28,
       "bytes": 14177
     },
     {
       "route": "/chairperson/action-routes/index.html",
       "status": 200,
-      "duration_ms": 20,
+      "duration_ms": 27,
       "bytes": 18440
     },
     {
       "route": "/chairperson/conflicts/index.html",
       "status": 200,
-      "duration_ms": 20,
+      "duration_ms": 27,
       "bytes": 10644
     },
     {
-      "route": "/campaign/index.html",
+      "route": "/news/vk-238997964-95/index.html",
       "status": 200,
-      "duration_ms": 19,
-      "bytes": 11759
+      "duration_ms": 26,
+      "bytes": 9860
     },
     {
       "route": "/calendar/index.html",
       "status": 200,
-      "duration_ms": 18,
+      "duration_ms": 25,
       "bytes": 25409
+    },
+    {
+      "route": "/campaign/index.html",
+      "status": 200,
+      "duration_ms": 25,
+      "bytes": 11759
+    },
+    {
+      "route": "/news/vk-238997964-950/index.html",
+      "status": 200,
+      "duration_ms": 25,
+      "bytes": 18896
     },
     {
       "route": "/calendar/action-routes/index.html",
       "status": 200,
-      "duration_ms": 17,
+      "duration_ms": 24,
       "bytes": 18279
     },
     {
-      "route": "/news/vk-238997964-898/index.html",
+      "route": "/news/vk-238997964-949/index.html",
       "status": 200,
-      "duration_ms": 13,
-      "bytes": 21293
+      "duration_ms": 24,
+      "bytes": 9932
     },
     {
-      "route": "/chairperson/learning/index.html",
+      "route": "/news/vk-238997964-952/index.html",
       "status": 200,
-      "duration_ms": 12,
-      "bytes": 9980
+      "duration_ms": 24,
+      "bytes": 16124
     },
     {
-      "route": "/documents/templates/resident-request-routing/index.html",
+      "route": "/news/vk-238997964-948/index.html",
       "status": 200,
-      "duration_ms": 12,
-      "bytes": 14573
+      "duration_ms": 23,
+      "bytes": 16427
     },
     {
-      "route": "/news/vk-238997964-264/index.html",
+      "route": "/news/vk-238997964-951/index.html",
       "status": 200,
-      "duration_ms": 12,
-      "bytes": 15994
-    },
-    {
-      "route": "/news/vk-238997964-267/index.html",
-      "status": 200,
-      "duration_ms": 12,
-      "bytes": 14775
-    },
-    {
-      "route": "/news/vk-238997964-268/index.html",
-      "status": 200,
-      "duration_ms": 12,
-      "bytes": 18010
+      "duration_ms": 23,
+      "bytes": 13868
     },
     {
       "route": "/chairperson/index.html",
       "status": 200,
-      "duration_ms": 11,
+      "duration_ms": 19,
       "bytes": 26308
     },
     {
-      "route": "/documents/templates/project-kit/index.html",
+      "route": "/chairperson/learning/index.html",
       "status": 200,
-      "duration_ms": 11,
-      "bytes": 16241
+      "duration_ms": 16,
+      "bytes": 9980
     },
     {
-      "route": "/done/chigorak-eco-team-2026/index.html",
+      "route": "/chairperson/news/index.html",
       "status": 200,
-      "duration_ms": 11,
-      "bytes": 10949
+      "duration_ms": 15,
+      "bytes": 7870
     },
     {
-      "route": "/news/vk-238997964-103/index.html",
+      "route": "/chairperson/meeting/index.html",
       "status": 200,
-      "duration_ms": 11,
-      "bytes": 12759
-    },
-    {
-      "route": "/news/vk-238997964-265/index.html",
-      "status": 200,
-      "duration_ms": 11,
-      "bytes": 15848
-    },
-    {
-      "route": "/news/vk-238997964-892/index.html",
-      "status": 200,
-      "duration_ms": 11,
-      "bytes": 20298
+      "duration_ms": 14,
+      "bytes": 10629
     }
   ]
 }
