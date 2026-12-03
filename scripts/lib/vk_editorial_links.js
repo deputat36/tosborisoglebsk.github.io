@@ -18,7 +18,7 @@ function applyEditorialLinks(records, dataset) {
     if (!entry || item.imported_from !== 'vk') return item;
     const slugs = tosSlugs({tos_slug: item.tos_slug, tos_slugs: entry.tos_slugs});
     return {...item, tos_slug: item.tos_slug || slugs[0] || '', tos_slugs: slugs,
-      editorial_links: safeEditorialLinks(entry.links), editorial_checked_at: data.checked_at,
+      editorial_links: safeEditorialLinks(entry.links), editorial_checked_at: entry.checked_at || data.checked_at,
       relation_note: entry.relation_note || ''};
   });
 }
