@@ -21,6 +21,7 @@ for (const item of links.entries) {
   assert(item.tos_slugs.length && item.tos_slugs.every(slug => slugs.has(slug)));
   assert(item.tos_slugs.every(slug => core.belongsToTos(actual,slug)), `Lost relationship ${item.id}`);
   assert.equal(actual.content_origin,'editorial','Relationships cannot upgrade trust');
+  assert.equal(actual.editorial_checked_at,item.checked_at || links.checked_at,'Preserve actual relationship review date');
   assert.deepEqual(safeEditorialLinks(item.links),item.links,'All configured links must pass the renderer safety policy');
 }
 assert.deepEqual(core.tosSlugs({tos_slug:'uyutnyy',tos_slugs:['uyutnyy','prostornyy','../bad',null]}),['uyutnyy','prostornyy']);
