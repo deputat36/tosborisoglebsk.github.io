@@ -70,6 +70,19 @@ function main(){
   archive=pager(archive,page).replace('</body>','<!-- Generated paginated news archive --></body>');
   fs.writeFileSync(file,archive);
  }
+ // Results use the same renderer in the static and interactive views.
+ const doneSummary={innerHTML:''};
+ const doneContext=vm.createContext({
+   window:{CollectionBrowserCore:core},
+   document:{querySelector:selector=>selector==='#done-summary'?doneSummary:null},
+   URLSearchParams
+ });
+ vm.runInContext(fs.readFileSync('assets/js/done.js','utf8'),doneContext);
+ const doneApi=vm.runInContext('({donePublished,doneDefaultVisible,doneCard,renderDoneSummary})',doneContext);
+ const visibleDone=JSON.parse(fs.readFileSync('data/done.json','utf8')).filter(doneApi.donePublished).filter(doneApi.doneDefaultVisible).sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
+ replaceMount('done/index.html','done-list',visibleDone.length?visibleDone.map(item=>doneApi.doneCard(item,toses)).join(''):'<div class="empty" data-done-empty-fallback>Содержательных историй пока нет.</div>');
+ doneApi.renderDoneSummary(visibleDone,visibleDone.length);
+ replaceMount('done/index.html','done-summary',doneSummary.innerHTML);
  // Keep the needs page usable without JavaScript or a working JSON endpoint.
  // Only substantive entries belong to the default needs list; editorial
  // data-collection requests remain discoverable through ?origin=request.
@@ -89,7 +102,7 @@ function main(){
  replaceMount('needs/index.html','needs-list',needsFallback);
  needsApi.renderNeedsSummary(visibleNeeds,visibleNeeds.length);
  replaceMount('needs/index.html','needs-summary',needsSummary.innerHTML);
- console.log(`Readable fallback: ${news.length} news, ${materialItems.length} materials, ${visibleNeeds.length} substantive needs (${allNeeds.length-visibleNeeds.length} editorial requests excluded)`);
+ console.log(`Readable fallback: ${news.length} news, ${materialItems.length} materials, ${visibleDone.length} substantive results, ${visibleNeeds.length} substantive needs (${allNeeds.length-visibleNeeds.length} editorial requests excluded)`);
 }
 if(require.main===module)main();
 module.exports={main};
