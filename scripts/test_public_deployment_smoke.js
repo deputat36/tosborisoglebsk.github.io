@@ -3,7 +3,7 @@ const assert = require('assert');
 const fs = require('fs');
 const os = require('os');
 const path = require('path');
-const { runSmoke, inspectTarget } = require('./lib/public_deployment_smoke');
+const { runSmoke, inspectTarget, createDefaultTargets } = require('./lib/public_deployment_smoke');
 
 function response(body, options = {}) {
   return new Response(body, {
@@ -23,6 +23,16 @@ function response(body, options = {}) {
   fs.writeFileSync(path.join(root, 'data', 'site_health.json'), '{"healthy":true}\n');
   fs.writeFileSync(path.join(root, 'actions-check', 'index.html'), '<!doctype html>\n<title>Actions</title>\n');
   fs.writeFileSync(path.join(root, 'sitemap.xml'), '<urlset></urlset>\n');
+
+  fs.writeFileSync(path.join(root, 'CNAME'), 'example.test\n');
+  const defaults = createDefaultTargets({ root, env: { GITHUB_REPOSITORY: 'example/repo' } });
+  for (const route of ['tos/', 'tos/tretyaki/', 'news/', 'grants/']) {
+    const target = defaults.find(item => item.localPath === route + 'index.html');
+    assert.ok(target, 'Missing public content target: ' + route);
+    assert.strictEqual(target.required, true);
+    assert.strictEqual(target.url, 'https://example.test/' + route);
+    assert.strictEqual(target.expectedContentType, 'text/html');
+  }
 
   const targets = [
     {
@@ -114,6 +124,20 @@ function response(body, options = {}) {
       failedReport.blocking_failures[0].errors.includes('Published content hash does not match repository file'),
       'The failure reason must explain the stale publication'
     );
+    const card = defaults.find(item => item.id === 'custom-tos-tretyaki');
+    fs.mkdirSync(path.join(root, 'tos', 'tretyaki'), { recursive: true });
+    fs.writeFileSync(path.join(root, card.localPath), '<p>13 news</p>');
+    const staleCard = await runSmoke({
+      root, targets: [card], attempts: 1, delayMs: 0,
+      reportPath: path.join(root, 'stale-card.json'),
+      fetchImpl: async (url) => {
+        const result = response('<p>7 news</p>');
+        result.__testUrl = url;
+        return result;
+      }
+    });
+    assert.strictEqual(staleCard.success, false, 'A stale TOS detail page must fail');
+    assert.deepStrictEqual(staleCard.blocking_failures.map(item => item.id), ['custom-tos-tretyaki']);
     // These invalid UTF-8 bytes used to collapse to the same replacement
     // character. Binary icon verification must compare the actual bytes.
     fs.writeFileSync(path.join(root, 'favicon.png'), Buffer.from([0x89, 0x50, 0x80, 0x0d, 0x0a]));
