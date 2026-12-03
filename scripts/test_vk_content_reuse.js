@@ -6,7 +6,7 @@ const core = require('../assets/js/collection-browser-core');
 const resident = require('../assets/js/resident-area-core');
 const {coverageFor, coverageMap} = require('./lib/content_coverage');
 const {mergeImportedNews} = require('./import_vk_news');
-const {applyEditorialLinks, safeEditorialLinks} = require('./lib/vk_editorial_links');
+const {applyEditorialLinks, safeEditorialLinks, headlineSignature, applyReviewedHeadline} = require('./lib/vk_editorial_links');
 const {renderExperience} = require('./lib/content_experience');
 const read = name => JSON.parse(fs.readFileSync('data/' + name + '.json','utf8'));
 const toses = read('toses'), slugs = new Set(toses.map(tos => tos.slug));
@@ -23,6 +23,20 @@ for (const item of links.entries) {
   assert.equal(actual.content_origin,'editorial','Relationships cannot upgrade trust');
   assert.equal(actual.editorial_checked_at,item.checked_at || links.checked_at,'Preserve actual relationship review date');
   assert.deepEqual(safeEditorialLinks(item.links),item.links,'All configured links must pass the renderer safety policy');
+  if (item.headline) {
+    assert.equal(actual.title,item.headline.title,'Reviewed title is used in generated news');
+    assert.equal(actual.editorial_original_title,item.headline.original_title,'Original title is retained');
+    assert.equal(headlineSignature(actual),item.headline.source_text_fingerprint,'Reviewed source fingerprint matches');
+    assert.deepEqual(applyReviewedHeadline(actual,item.headline),actual,'Headline overlay is idempotent');
+    assert.equal(applyReviewedHeadline(actual,null).title,item.headline.original_title,'Removing review restores original title');
+    const changed = {...actual,text:[...(actual.text || []),'Новый текст автора']};
+    assert.equal(applyReviewedHeadline(changed,item.headline).title,item.headline.original_title,'Edited source disables reviewed headline');
+    assert.deepEqual(applyReviewedHeadline(changed,item.headline).text,changed.text,'Author text is not rewritten');
+    const freshTitle = {...actual,title:'Новый заголовок автора'};
+    assert.equal(applyReviewedHeadline(freshTitle,item.headline).title,freshTitle.title);
+    const unavailable = {...actual,source_unavailable:true};
+    assert.equal(applyReviewedHeadline(unavailable,item.headline).title,item.headline.original_title);
+  }
 }
 assert.deepEqual(core.tosSlugs({tos_slug:'uyutnyy',tos_slugs:['uyutnyy','prostornyy','../bad',null]}),['uyutnyy','prostornyy']);
 for (const slug of ['uyutnyy','prostornyy']) {
@@ -43,6 +57,11 @@ assert.equal(imported[0].title,fresh.title);
 assert.deepEqual(core.tosSlugs(imported[0]),['uyutnyy','prostornyy'],'Full re-import retains reviewed participants');
 assert.deepEqual(imported[0].images,vk.images,'Remote media is not copied or rewritten');
 assert.deepEqual(applyEditorialLinks(imported),imported,'Editorial enrichment is idempotent');
+const currentTitle = {...vk, title:vk.editorial_original_title, text:vk.text};
+const reimported = mergeImportedNews([vk],[currentTitle]);
+assert.equal(reimported[0].title,vk.title,'Unchanged source retains reviewed headline after import');
+const changedTitle = mergeImportedNews([vk],[{...currentTitle,text:['Изменённый исходный текст']}]);
+assert.equal(changedTitle[0].title,currentTitle.title,'Changed source disables reviewed headline after import');
 const contextual = news.find(item => item.id === 'vk-238997964-819');
 assert(contextual.relation_note.includes('2027') && contextual.relation_note.includes('ДК'));
 const generated = fs.readFileSync('news/vk-238997964-584/index.html','utf8');

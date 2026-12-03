@@ -218,7 +218,11 @@ function mergeImportedNews(existing, imported, vkLimit = Infinity) {
     const previous = byId.get(item.id);
     if (previous && previous.imported_from !== 'vk') throw Error('VK ID collides with canonical material.');
     // Keep first-import timestamp and editorial provenance; never duplicate stable IDs.
-    byId.set(item.id,{...previous,...item,imported_at:previous?.imported_at || new Date().toISOString()});
+    const combined = {...previous,...item,imported_at:previous?.imported_at || new Date().toISOString()};
+    // A fresh import has its own source-derived title, not a previous editorial title.
+    delete combined.editorial_original_title;
+    delete combined.editorial_applied_title;
+    byId.set(item.id, combined);
   }
   const records = [...byId.values()];
   const canonical = records.filter(item => item.imported_from !== 'vk');
