@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T19:42:47.469Z",
+  "generated_at": "2026-12-03T19:49:36.447Z",
   "base_url": "http://127.0.0.1:4173",
   "concurrency": 8,
   "pages_indexed": 1432,
   "pages_checked": 1432,
-  "links_discovered": 38341,
+  "links_discovered": 38342,
   "internal_links_checked": 26894,
   "unique_internal_targets": 3264,
   "external_links_ignored": 7170,
@@ -16,122 +16,122 @@
     {
       "route": "/chairperson/first-30-days/index.html",
       "status": 200,
-      "duration_ms": 1063,
+      "duration_ms": 1050,
       "bytes": 10359
-    },
-    {
-      "route": "/news/vk-238997964-92/index.html",
-      "status": 200,
-      "duration_ms": 1012,
-      "bytes": 9671
-    },
-    {
-      "route": "/needs/update-data-prostornyy-2026/index.html",
-      "status": 200,
-      "duration_ms": 83,
-      "bytes": 10529
-    },
-    {
-      "route": "/needs/update-data-ulyanovka-2026/index.html",
-      "status": 200,
-      "duration_ms": 83,
-      "bytes": 10435
-    },
-    {
-      "route": "/needs/update-data-podstepki-2026/index.html",
-      "status": 200,
-      "duration_ms": 82,
-      "bytes": 10707
-    },
-    {
-      "route": "/needs/update-data-tancyrey-2026/index.html",
-      "status": 200,
-      "duration_ms": 82,
-      "bytes": 10511
-    },
-    {
-      "route": "/needs/update-data-tretyaki-2026/index.html",
-      "status": 200,
-      "duration_ms": 82,
-      "bytes": 10469
-    },
-    {
-      "route": "/needs/update-data-port-artur-2026/index.html",
-      "status": 200,
-      "duration_ms": 81,
-      "bytes": 10515
-    },
-    {
-      "route": "/needs/update-data-severnyy-39-2026/index.html",
-      "status": 200,
-      "duration_ms": 81,
-      "bytes": 10465
     },
     {
       "route": "/action-routes/index.html",
       "status": 200,
-      "duration_ms": 48,
+      "duration_ms": 131,
       "bytes": 11056
-    },
-    {
-      "route": "/campaign/index.html",
-      "status": 200,
-      "duration_ms": 27,
-      "bytes": 11759
-    },
-    {
-      "route": "/chairperson/action-routes/index.html",
-      "status": 200,
-      "duration_ms": 25,
-      "bytes": 18440
     },
     {
       "route": "/chairperson/documents/index.html",
       "status": 200,
-      "duration_ms": 24,
+      "duration_ms": 107,
       "bytes": 14177
+    },
+    {
+      "route": "/chairperson/action-routes/index.html",
+      "status": 200,
+      "duration_ms": 105,
+      "bytes": 18440
     },
     {
       "route": "/chairperson/conflicts/index.html",
       "status": 200,
-      "duration_ms": 23,
+      "duration_ms": 105,
       "bytes": 10644
     },
     {
       "route": "/calendar/index.html",
       "status": 200,
-      "duration_ms": 22,
+      "duration_ms": 103,
       "bytes": 25409
+    },
+    {
+      "route": "/campaign/index.html",
+      "status": 200,
+      "duration_ms": 103,
+      "bytes": 11759
     },
     {
       "route": "/calendar/action-routes/index.html",
       "status": 200,
-      "duration_ms": 21,
+      "duration_ms": 98,
       "bytes": 18279
     },
     {
-      "route": "/news/vk-238997964-854/index.html",
-      "status": 200,
-      "duration_ms": 19,
-      "bytes": 16169
-    },
-    {
-      "route": "/news/vk-238997964-840/index.html",
+      "route": "/chairperson/learning/index.html",
       "status": 200,
       "duration_ms": 18,
-      "bytes": 12166
+      "bytes": 9980
     },
     {
-      "route": "/news/vk-238997964-853/index.html",
+      "route": "/chairperson/index.html",
       "status": 200,
-      "duration_ms": 18,
-      "bytes": 16267
+      "duration_ms": 16,
+      "bytes": 26308
     },
     {
-      "route": "/news/vk-238997964-850/index.html",
+      "route": "/news/vk-238997964-27/index.html",
+      "status": 200,
+      "duration_ms": 16,
+      "bytes": 17832
+    },
+    {
+      "route": "/news/vk-238997964-978/index.html",
+      "status": 200,
+      "duration_ms": 16,
+      "bytes": 15508
+    },
+    {
+      "route": "/news/vk-238997964-982/index.html",
+      "status": 200,
+      "duration_ms": 15,
+      "bytes": 16522
+    },
+    {
+      "route": "/news/vk-238997964-983/index.html",
+      "status": 200,
+      "duration_ms": 15,
+      "bytes": 10465
+    },
+    {
+      "route": "/news/vk-238997964-985/index.html",
+      "status": 200,
+      "duration_ms": 15,
+      "bytes": 15157
+    },
+    {
+      "route": "/done/makashevka-kokhanochka-reboot-2022/index.html",
       "status": 200,
       "duration_ms": 14,
-      "bytes": 11660
+      "bytes": 9961
+    },
+    {
+      "route": "/news/vk-238997964-979/index.html",
+      "status": 200,
+      "duration_ms": 14,
+      "bytes": 23178
+    },
+    {
+      "route": "/news/vk-238997964-98/index.html",
+      "status": 200,
+      "duration_ms": 14,
+      "bytes": 13538
+    },
+    {
+      "route": "/news/vk-238997964-981/index.html",
+      "status": 200,
+      "duration_ms": 14,
+      "bytes": 15508
+    },
+    {
+      "route": "/news/vk-238997964-984/index.html",
+      "status": 200,
+      "duration_ms": 14,
+      "bytes": 20260
     }
   ]
 }
