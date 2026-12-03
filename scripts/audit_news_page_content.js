@@ -95,12 +95,14 @@ function main() {
     errors.push('news page must link to VK community');
   }
 
-  if (!html.includes('1 489 360') || !html.includes('ТОС «Миролюбие»')) {
-    errors.push('verified featured news block must preserve the confirmed Mirlyubie grant result');
+  const featuredItem = publishedNews.find(item => item.id === 'mirolyubie-project-winner-2026' && item.content_origin === 'verified');
+  const featuredHtml = html.match(/<section class="section" id="verified-news">([\s\S]*?)<\/section>/)?.[1] || '';
+  const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  if (!featuredItem || !featuredHtml.includes('data-news-id="'+escape(featuredItem.id)+'"') || !featuredHtml.includes('<h2>'+escape(featuredItem.title)+'</h2>') || !featuredHtml.includes('<p>'+escape(featuredItem.lead)+'</p>')) {
+    errors.push('featured news must match the current published verified record');
   }
-
-  if (!html.includes('Начало, ход и завершение работ будут указаны только после отдельного подтверждения ТОС')) {
-    errors.push('verified news block must not imply project implementation without confirmation');
+  if (!html.includes('Победа в конкурсе и запрашиваемая сумма не подтверждают перечисление средств или выполнение работ.')) {
+    errors.push('news guidance must distinguish contest results from funding transfer and implementation');
   }
 
   if (!html.includes('Не каждая запись в ленте является подтверждённой новостью')) {
