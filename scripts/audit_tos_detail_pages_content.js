@@ -155,6 +155,11 @@ function auditRelatedContent(errors, line, html, slug, datasets) {
         errors.push(`${line}: ${collection}/${id} must not invent content origin`);
       }
 
+      if (collection === 'news' && item.relation_note) {
+        expectIncludes(errors, line, html, `data-related-context="${escapeHtml(id)}"`, `missing visible territorial context for news/${id}`);
+        expectIncludes(errors, line, html, escapeHtml(item.relation_note), `missing reviewed relation note for news/${id}`);
+      }
+
       if (collection === 'events') {
         expectIncludes(errors, line, html, 'href="/calendar/"', `missing calendar link for event ${id}`);
       } else {
