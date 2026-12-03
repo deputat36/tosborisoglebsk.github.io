@@ -8,6 +8,8 @@
   const quality = window.TOS_UPDATE_QUALITY;
   let currentScenario = 'card';
   let tosItems = [];
+  // Preserve the selected territory while the asynchronous catalogue loads.
+  let pendingTos = null;
 
   const form = document.querySelector('#update-form');
   const fieldsRoot = document.querySelector('#dynamic-fields');
@@ -44,7 +46,7 @@
       scenarioValues[currentScenario] = formValues();
       localStorage.setItem(STORAGE_KEY, JSON.stringify({
         scenario: currentScenario,
-        tos: tosSelect.value,
+        tos: pendingTos ?? tosSelect.value,
         scenarioValues,
         confirmed: Boolean(form.elements.confirmed?.checked),
         publicationChecked: Boolean(form.elements.publication_checked?.checked)
@@ -102,7 +104,7 @@
     const draft = loadDraft();
     const saved = draft.scenarioValues?.[currentScenario] || (draft.scenario === currentScenario ? draft.values : {}) || {};
     Object.entries(saved).forEach(([name, value]) => {
-      if (form.elements[name] && name !== 'confirmed' && name !== 'publication_checked') form.elements[name].value = value;
+      if (form.elements[name] && name !== 'confirmed' && name !== 'publication_checked' && name !== 'tos_slug') form.elements[name].value = value;
     });
     if (form.elements.confirmed) form.elements.confirmed.checked = Boolean(draft.confirmed);
     if (form.elements.publication_checked) form.elements.publication_checked.checked = Boolean(draft.publicationChecked);
@@ -273,10 +275,8 @@
         tosSelect.appendChild(option);
       });
 
-      const queryTos = new URLSearchParams(location.search).get('tos');
-      const draft = loadDraft();
-      if (queryTos && tosItems.some((item) => item.slug === queryTos)) tosSelect.value = queryTos;
-      else if (draft.tos && tosItems.some((item) => item.slug === draft.tos)) tosSelect.value = draft.tos;
+      if (pendingTos && tosItems.some((item) => item.slug === pendingTos)) tosSelect.value = pendingTos;
+      pendingTos = null;
       updateTosLink();
       updatePreview();
     } catch {
@@ -336,6 +336,7 @@
     } catch {}
     form.reset();
     tosSelect.value = '';
+    pendingTos = '';
     currentScenario = 'card';
     updateScenarioButtons();
     renderFields();
@@ -354,7 +355,7 @@
 
   form.addEventListener('input', updatePreview);
   form.addEventListener('change', updatePreview);
-  tosSelect.addEventListener('change', () => { updateTosLink(); updatePreview(); });
+  tosSelect.addEventListener('change', () => { pendingTos = null; updateTosLink(); updatePreview(); });
   document.querySelector('#copy-message').addEventListener('click', copyMessage);
   document.querySelector('#download-message').addEventListener('click', downloadMessage);
   document.querySelector('#reset-form').addEventListener('click', resetForm);
@@ -365,6 +366,7 @@
 
   const draft = loadDraft();
   const params = new URLSearchParams(location.search);
+  pendingTos = params.get('tos') || draft.tos || '';
   const hashScenario = location.hash.replace(/^#template-/, '').replace(/^#/, '');
   const queryScenario = params.get('type') || params.get('scenario') || (scenarios[hashScenario] ? hashScenario : '');
   if (queryScenario && scenarios[queryScenario]) currentScenario = queryScenario;
