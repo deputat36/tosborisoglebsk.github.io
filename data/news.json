@@ -404,7 +404,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "chkalovec",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -413,7 +413,13 @@
     "vk_edited": 0,
     "source_unavailable": false,
     "unavailable_only": false,
-    "imported_at": "2026-11-20T11:19:09.101Z"
+    "imported_at": "2026-11-20T11:19:09.101Z",
+    "tos_slugs": [
+      "chkalovec"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Председатель ТОС «Чкаловец» поделилась оценкой обучающего семинара по грантовым заявкам; организатором встречи ТОС не назван."
   },
   {
     "id": "vk-238997964-998",
@@ -1129,7 +1135,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "gubari",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -1138,7 +1144,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.840Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "gubari"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Детская творческая работа ко Дню народного единства в селе Губари; событие территории."
   },
   {
     "id": "vk-238997964-989",
@@ -1301,7 +1313,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "petrovskoe",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -1310,7 +1322,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.840Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "petrovskoe"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Праздничная программа и ярмарка в Петровском Доме культуры; событие территории."
   },
   {
     "id": "vk-238997964-986",
@@ -2715,7 +2733,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "gubari",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -2724,7 +2742,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.840Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "gubari"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Конкурсно-игровая программа Губаревского СДК для школьников и родителей; событие территории."
   },
   {
     "id": "voronezh-tos-public-chamber-roundtable-2026-10",
@@ -3445,7 +3469,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "gubari",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -3454,7 +3478,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.840Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "gubari"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Детский творческий мастер-класс в Губаревском СДК; событие территории."
   },
   {
     "id": "vk-238997964-957",
@@ -4053,7 +4083,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "tretyaki",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -4062,7 +4092,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.840Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "tretyaki"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "21 октября сотрудники Третьяковского КДЦ, лесничества и жители участвовали в посадке леса; не приписывается ТОС."
   },
   {
     "id": "vk-238997964-947",
@@ -4435,7 +4471,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "gorelka",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -4444,7 +4480,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.840Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "gorelka"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Выставка кукол в национальных костюмах Горельского СДК; событие территории."
   },
   {
     "id": "vk-238997964-942",
@@ -4662,7 +4704,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "gubari",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -4671,7 +4713,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.840Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "gubari"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Мастер-класс ко Дню отца в Губаревском СДК; событие территории."
   },
   {
     "id": "vk-238997964-939",
@@ -5043,7 +5091,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "tretyaki",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -5052,7 +5100,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.840Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "tretyaki"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Творческая мастерская «Картины из крупы» в Третьяковском доме культуры; событие территории."
   },
   {
     "id": "vk-238997964-933",
@@ -5563,7 +5617,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "gorelka",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -5572,7 +5626,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.840Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "gorelka"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Диплом творческой группы «Восход» Горельского СДК на молодёжной ассамблее; достижение группы, не ТОС."
   },
   {
     "id": "vk-238997964-925",
@@ -6784,7 +6844,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "tretyaki",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -6793,7 +6853,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.840Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "tretyaki"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Акция дорожной безопасности волонтёрского объединения «В ритме жизни» в Третьяках; не приписывается ТОС."
   },
   {
     "id": "vk-238997964-907",
@@ -6904,7 +6970,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "tretyaki",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -6913,7 +6979,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.840Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "tretyaki"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "14 октября сотрудники КДЦ, Песковского лесничества и жители Третьяков участвовали в посадке леса; событие территории."
   },
   {
     "id": "obraz-tos-mini-deadline-2026-10",
@@ -6979,7 +7051,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "gubari",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -6988,7 +7060,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.840Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "gubari"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Субботник на территории Губаревского СДК; участие ТОС не установлено."
   },
   {
     "id": "vk-238997964-904",
@@ -7635,7 +7713,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "chkalovec",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -7644,7 +7722,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.840Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "chkalovec"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Мини-интервью ОАТОС с председателем ТОС «Чкаловец» о наставничестве и развитии движения."
   },
   {
     "id": "vk-238997964-892",
@@ -8022,7 +8106,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "gorelka",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -8031,7 +8115,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.840Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "gorelka"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Выставка детских рисунков «Золотая осень» в Горельском СДК; событие территории."
   },
   {
     "id": "vk-238997964-887",
@@ -8228,7 +8318,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "bogana",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -8237,7 +8327,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.840Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "bogana"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Субботник сотрудников Боганского СДК совместно с сельской библиотекой; не приписывается ТОС."
   },
   {
     "id": "vk-238997964-884",
@@ -8273,7 +8369,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "gorelka",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -8282,7 +8378,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.840Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "gorelka"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Горельский СДК сообщил об установке доски объявлений в центре села; исполнитель работ не указан."
   },
   {
     "id": "vk-238997964-883",
@@ -8386,7 +8488,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "tretyaki",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -8395,7 +8497,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "tretyaki"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Оздоровительное мероприятие «Будем здоровы!» в Третьяковском КДЦ; событие территории."
   },
   {
     "id": "vk-238997964-882",
@@ -8576,7 +8684,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "gorelka",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -8585,7 +8693,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "gorelka"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Уборка и уход за растениями возле СДК по публикации Горельского СДК; участие ТОС не установлено."
   },
   {
     "id": "vk-238997964-880",
@@ -9000,7 +9114,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "gubari",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -9009,7 +9123,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "gubari"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Акция Губаревского СДК «Дорогим учителям»; событие территории."
   },
   {
     "id": "vk-238997964-873",
@@ -9093,7 +9213,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "chkalovec",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -9102,7 +9222,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "chkalovec"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Публикация «Глас-Медиа» о победе председателя ТОС «Чкаловец» в конкурсе наставников; это освещение того же награждения 2 октября, что и в публикации администрации."
   },
   {
     "id": "vk-238997964-870",
@@ -9273,7 +9399,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "chkalovec",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -9282,7 +9408,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "chkalovec"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Сообщение администрации о победе председателя ТОС «Чкаловец» в номинации «Лучший наставник ТОС Воронежской области»; то же награждение 2 октября."
   },
   {
     "id": "vk-238997964-866",
@@ -9332,7 +9464,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "bogana",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -9341,7 +9473,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "bogana"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Профилактическая беседа для молодёжи в Боганском СДК; событие территории."
   },
   {
     "id": "vk-238997964-865",
@@ -9547,7 +9685,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "gorelka",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -9556,7 +9694,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "gorelka"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Осенний субботник возле Горельского СДК, на детской площадке и у братской могилы; участие ТОС не установлено."
   },
   {
     "id": "vk-238997964-862",
@@ -11343,7 +11487,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "gubari",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -11352,7 +11496,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "gubari"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Мастер-класс «Осеннее настроение» в Губаревском СДК; событие территории."
   },
   {
     "id": "vk-238997964-833",
@@ -11600,7 +11750,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "tretyaki",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -11609,7 +11759,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "tretyaki"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Познавательная программа о традиционном пуховом платке в Третьяковском КДЦ; событие территории."
   },
   {
     "id": "vk-238997964-828",
@@ -12235,7 +12391,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "tretyaki",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -12244,7 +12400,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "tretyaki"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Спортивное мероприятие «Будем здоровы» 23 сентября в Третьяковском КДЦ; событие территории."
   },
   {
     "id": "vk-238997964-819",
@@ -12964,7 +13126,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "gubari",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -12973,7 +13135,15 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "gubari",
+      "makashevka",
+      "tretyaki"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Благотворительная акция «Белый цветок» в Губарях с участием коллективов трёх сельских домов культуры; единая публикация о сотрудничестве территорий, не отчёт о работе ТОС."
   },
   {
     "id": "vk-238997964-808",
