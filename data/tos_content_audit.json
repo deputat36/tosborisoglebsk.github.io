@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-12-03T18:02:09.884Z",
+    "generated_at": "2026-12-03T18:50:53.168Z",
     "stale_after_days": 180,
     "total_tos": 26,
     "high_priority": 4,
@@ -225,14 +225,14 @@
         "Потребности"
       ],
       "linked": {
-        "news": 13,
+        "news": 21,
         "done": 2,
         "needs": 0,
         "projects": 3,
         "events": 0
       },
       "linked_all": {
-        "news": 13,
+        "news": 21,
         "done": 2,
         "needs": 1,
         "projects": 3,
@@ -248,7 +248,7 @@
       "linked_origins": {
         "news": {
           "verified": 3,
-          "editorial": 10,
+          "editorial": 18,
           "starter": 0,
           "request": 0
         },
@@ -485,14 +485,14 @@
         "Проекты"
       ],
       "linked": {
-        "news": 15,
+        "news": 16,
         "done": 7,
         "needs": 0,
         "projects": 0,
         "events": 0
       },
       "linked_all": {
-        "news": 16,
+        "news": 17,
         "done": 7,
         "needs": 0,
         "projects": 0,
@@ -508,7 +508,7 @@
       "linked_origins": {
         "news": {
           "verified": 0,
-          "editorial": 15,
+          "editorial": 16,
           "starter": 0,
           "request": 1
         },
@@ -1001,14 +1001,14 @@
         "Проекты"
       ],
       "linked": {
-        "news": 42,
+        "news": 48,
         "done": 6,
         "needs": 0,
         "projects": 0,
         "events": 0
       },
       "linked_all": {
-        "news": 43,
+        "news": 49,
         "done": 6,
         "needs": 0,
         "projects": 0,
@@ -1024,7 +1024,7 @@
       "linked_origins": {
         "news": {
           "verified": 0,
-          "editorial": 42,
+          "editorial": 48,
           "starter": 0,
           "request": 1
         },
@@ -1421,14 +1421,14 @@
         "Потребности"
       ],
       "linked": {
-        "news": 13,
+        "news": 14,
         "done": 1,
         "needs": 0,
         "projects": 2,
         "events": 0
       },
       "linked_all": {
-        "news": 14,
+        "news": 15,
         "done": 1,
         "needs": 1,
         "projects": 2,
@@ -1444,7 +1444,7 @@
       "linked_origins": {
         "news": {
           "verified": 1,
-          "editorial": 12,
+          "editorial": 13,
           "starter": 0,
           "request": 1
         },
@@ -1589,14 +1589,14 @@
         "Потребности"
       ],
       "linked": {
-        "news": 13,
+        "news": 21,
         "done": 1,
         "needs": 0,
         "projects": 2,
         "events": 0
       },
       "linked_all": {
-        "news": 13,
+        "news": 21,
         "done": 1,
         "needs": 1,
         "projects": 2,
@@ -1612,7 +1612,7 @@
       "linked_origins": {
         "news": {
           "verified": 1,
-          "editorial": 12,
+          "editorial": 20,
           "starter": 0,
           "request": 0
         },
@@ -1673,14 +1673,14 @@
         "Потребности"
       ],
       "linked": {
-        "news": 36,
+        "news": 40,
         "done": 5,
         "needs": 0,
         "projects": 5,
         "events": 0
       },
       "linked_all": {
-        "news": 36,
+        "news": 40,
         "done": 5,
         "needs": 1,
         "projects": 5,
@@ -1696,7 +1696,7 @@
       "linked_origins": {
         "news": {
           "verified": 5,
-          "editorial": 31,
+          "editorial": 35,
           "starter": 0,
           "request": 0
         },
@@ -1756,14 +1756,14 @@
         "Потребности"
       ],
       "linked": {
-        "news": 81,
+        "news": 83,
         "done": 1,
         "needs": 0,
         "projects": 2,
         "events": 0
       },
       "linked_all": {
-        "news": 82,
+        "news": 84,
         "done": 1,
         "needs": 1,
         "projects": 2,
@@ -1779,7 +1779,7 @@
       "linked_origins": {
         "news": {
           "verified": 1,
-          "editorial": 80,
+          "editorial": 82,
           "starter": 0,
           "request": 1
         },
