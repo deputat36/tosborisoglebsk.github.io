@@ -17,14 +17,6 @@ async function fetchJson(url) {
 function fallbackReportFromTosAudit(audit) {
   const summary = audit.summary || {};
   const items = audit.items || [];
-  const healthScore = Math.max(0, Math.min(100,
-    100
-    - (summary.high_priority || 0) * 3
-    - (summary.needs_review_count || 0) * 4
-    - (summary.without_phone || 0) * 2
-    - (summary.without_social || 0) * 2
-  ));
-
   const recommended = [];
   if (summary.high_priority) recommended.push(`Закрыть ${summary.high_priority} карточки ТОС с высоким приоритетом: контакты, соцсети, источники, логотипы.`);
   if (summary.verified_count === 0) recommended.push('Повысить доверие к каталогу: выбрать 3-5 карточек и довести их до статуса «подтверждено».');
@@ -35,7 +27,7 @@ function fallbackReportFromTosAudit(audit) {
   return {
     generated_at: audit.generated_at || null,
     fallback: true,
-    health_score: healthScore,
+    health_score: null,
     catalog: summary,
     pages: {},
     priority_tos: items.filter((item) => item.priority === 'Высокий').map((item) => ({
@@ -93,6 +85,10 @@ function renderFindings(report) {
   return `<div class="section-head" style="margin:22px 0 12px"><div><h3>Ключевые выводы аудита</h3><p>Что уже хорошо и где главный риск</p></div></div><div class="grid">${findings.map((item) => `<article class="card"><div class="card-inner"><span class="tag ${item.level === 'risk' ? 'warn' : item.level === 'good' ? 'ok' : ''}">${healthEsc(item.area)}</span><p>${healthEsc(item.finding)}</p></div></article>`).join('')}</div>`;
 }
 
+function healthCount(value) {
+  return Number.isInteger(value) && value >= 0 ? value : '—';
+}
+
 function renderSummary(report, summaryBox) {
   const catalog = report.catalog || {};
   const pages = report.pages || {};
@@ -100,9 +96,11 @@ function renderSummary(report, summaryBox) {
   const penalties = penaltyList(report.score_breakdown);
   summaryBox.innerHTML = `
     <div class="grid">
-      <article class="card"><div class="card-inner"><span class="tag">Оценка</span><h3>${healthEsc(report.health_score ?? '—')} / 100</h3><p>Сводная техническая и редакционная оценка состояния портала.</p></div></article>
+      <article class="card"><div class="card-inner"><span class="tag">Редакционный и технический индекс</span><h3>${report.fallback || report.health_score == null ? 'Нет данных' : healthEsc(report.health_score) + ' / 100'}</h3><p>Учитывает штрафы за непроверенные карточки, контакты и технические ошибки. Не является отдельной оценкой качества сайта.</p></div></article>
+      <article class="card"><div class="card-inner"><span class="tag">Внутренние ссылки</span><h3>${healthEsc(report.fallback ? '—' : healthCount(pages.broken_internal_links_count))}</h3><p>Ошибок по последнему полному техническому отчёту.</p></div></article>
+      <article class="card"><div class="card-inner"><span class="tag">SEO-основа</span><h3>${healthEsc(report.fallback ? '—' : healthCount(pages.seo_warnings_count))}</h3><p>Базовых предупреждений. Это не число проиндексированных страниц.</p></div></article>
       <article class="card"><div class="card-inner"><span class="tag">ТОС</span><h3>${healthEsc(catalog.total_tos ?? '—')}</h3><p>Карточек в каталоге. Высокий приоритет: ${healthEsc(catalog.high_priority ?? 0)}.</p></div></article>
-      <article class="card"><div class="card-inner"><span class="tag">Доверие</span><h3>${healthEsc(catalog.verified_count ?? 0)}</h3><p>Карточек со статусом «подтверждено». Частично проверено: ${healthEsc(catalog.partial_count ?? 0)}.</p></div></article>
+      <article class="card"><div class="card-inner"><span class="tag">Доверие</span><h3>${healthEsc(catalog.verified_count ?? 0)}</h3><p>Карточек со статусом «подтверждено». Частично проверено: ${healthEsc(healthCount(catalog.partial_count))}. Требуют проверки: ${healthEsc(healthCount(catalog.needs_review_count))}.</p></div></article>
       <article class="card"><div class="card-inner"><span class="tag">Страницы</span><h3>${healthEsc(pages.public ?? '—')}</h3><p>Публичных страниц. SEO-предупреждений: ${healthEsc(pages.seo_warnings_count ?? '—')}.</p></div></article>
     </div>
     ${penalties ? `<div class="notice"><b>Расчёт оценки:</b><ul>${penalties}</ul><p class="tiny">${healthEsc(report.score_breakdown?.note || '')}</p></div>` : ''}
@@ -200,16 +198,22 @@ function renderPriority(report, priorityBox) {
 }
 
 function renderTechnical(report, technicalBox) {
+  if (report.fallback) {
+    technicalBox.innerHTML = '<div class="notice">Технический отчёт недоступен. Наличие ошибок ссылок и SEO-предупреждений неизвестно; показана только сводка каталога.</div>';
+    return;
+  }
   const links = report.broken_internal_links || [];
   const seo = report.seo_warnings || [];
   const linkHtml = links.length
     ? `<h3>Битые внутренние ссылки</h3><ul>${links.slice(0, 10).map((item) => `<li>${healthEsc(item.page)}: ${healthEsc(item.link)}${item.reason ? ` — ${healthEsc(item.reason)}` : ''}</li>`).join('')}</ul>`
-    : '<p>Битые внутренние ссылки в отчёте не найдены.</p>';
+    : report.pages?.broken_internal_links_count === 0
+      ? '<p>Битые внутренние ссылки в отчёте не найдены.</p>'
+      : '<p>Сведения об ошибках внутренних ссылок отсутствуют или неполны.</p>';
   const seoHtml = seo.length
     ? `<h3>SEO-предупреждения</h3><ul>${seo.slice(0, 10).map((item) => `<li>${healthEsc(item.page)}: ${(item.warnings || []).map(healthEsc).join(', ')}</li>`).join('')}</ul>`
-    : report.fallback
-      ? '<p>Полные SEO-предупреждения появятся после формирования <code>/data/site_health.json</code>.</p>'
-      : '<p>SEO-предупреждений в отчёте нет.</p>';
+    : report.pages?.seo_warnings_count === 0
+      ? '<p>SEO-предупреждений в отчёте нет.</p>'
+      : '<p>Сведения о SEO-предупреждениях отсутствуют или неполны.</p>';
   technicalBox.innerHTML = `${linkHtml}${seoHtml}`;
 }
 
