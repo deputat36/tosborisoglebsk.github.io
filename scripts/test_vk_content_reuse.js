@@ -63,8 +63,12 @@ for (const practice of practices) {
   assert(practice.examples.length > 0);
   assert(page.includes(`id="${practice.id}"`),'Practices work as deep links without scripts');
   for (const example of practice.examples) {
-    assert(news.some(item => `/news/${item.id}/` === example.href));
+    const sourceNews = news.find(item => `/news/${item.id}/` === example.href);
+    assert(sourceNews, `Missing practice news: ${practice.id} / ${example.href}`);
     assert(/^https:\/\/vk\.com\/wall-?\d+_\d+$/.test(example.source_url));
+    const sources = [{source_url: sourceNews.source_url, date: sourceNews.date}, ...(sourceNews.reposts || [])];
+    assert(sources.some(source => source.source_url === example.source_url && source.date === example.source_date),
+      `Practice source and date must belong to the referenced news: ${practice.id} / ${example.href}`);
   }
 }
 assert(page.includes('data-practice-controls hidden'),'No-script reading does not show unusable filters');
