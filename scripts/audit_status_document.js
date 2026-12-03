@@ -179,6 +179,13 @@ function runCli() {
         console.error(`- LINK ${item.page || '(unknown route)'}: ${item.link || ''} — ${item.reason || 'missing target'}`);
       }
     }
+    const technical = loadJson(technicalPath);
+    for (const page of (technical.page_findings || []).slice(0, 20)) {
+      console.error(`- TECH ${page.path}: ${JSON.stringify(page.issues)}`);
+    }
+    for (const asset of (technical.over_budget_assets || []).slice(0, 20)) {
+      console.error(`- BUDGET ${asset.path}: ${asset.size_bytes} bytes`);
+    }
     process.exit(1);
   }
 
