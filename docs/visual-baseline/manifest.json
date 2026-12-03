@@ -472,7 +472,12 @@
       "technical_violations": [],
       "console_errors": [],
       "page_errors": [],
-      "failed_requests": []
+      "failed_requests": [],
+      "reviewed_raster_sha256": [
+        "168c0a712357214aa6d00c891db23a6b333a51fb2e4b2af30c73201f4b890aba",
+        "fa181cba6b12e9c78b71851391c7ccb0737e3c7ebf740855a2275bd01769fb36"
+      ],
+      "raster_review_note": "03.12.2026: визуально сопоставлены исходный PNG и css-reg-008.png из CI 47171646217, artifact 15758473190 (visual-baseline-470-1), capture 22d52a9a7b19cec98c07d24314c6353bf666a8ff. После #425 изменились метки, заголовок и текст подтверждённой новости Миролюбия; компоновка, кнопки, читаемость и ширина 1180 сохранены. 29837 значимых пикселей относятся к изменению содержимого. Принимаются только два точных PNG по SHA-256, пороги и остальные кейсы не изменены."
     },
     {
       "case_id": "css-reg-009",
