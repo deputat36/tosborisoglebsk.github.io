@@ -69,6 +69,19 @@ function createDefaultTargets({ root, env = process.env } = {}) {
       allowedFinalHosts: [cname]
     },
     ...[
+      ['tos-catalog', 'tos/'],
+      ['tos-tretyaki', 'tos/tretyaki/'],
+      ['news', 'news/'],
+      ['grants', 'grants/']
+    ].map(([name, route]) => ({
+      id: `custom-${name}`,
+      url: `${customBase}/${route}`,
+      localPath: `${route}index.html`,
+      required: true,
+      expectedContentType: 'text/html',
+      allowedFinalHosts: [cname]
+    })),
+    ...[
       ['ico', 'favicon.ico', 'image/'],
       ['png', 'favicon.png', 'image/png'],
       ['svg', 'favicon.svg', 'image/svg+xml'],
