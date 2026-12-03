@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:36:51.677Z",
+  "generated_at": "2026-12-03T19:42:42.000Z",
   "site_url": "https://tosborisoglebsk.ru",
   "health_score": 0,
   "score_breakdown": {
@@ -25,7 +25,7 @@
     "происхождение публикаций и разделение содержательных материалов, стартовых заготовок и редакционных запросов"
   ],
   "catalog": {
-    "generated_at": "2026-12-03T19:37:10.612Z",
+    "generated_at": "2026-12-03T19:42:58.258Z",
     "stale_after_days": 180,
     "total_tos": 26,
     "high_priority": 4,
@@ -200,7 +200,7 @@
     {
       "level": "good",
       "area": "Навигационная целостность",
-      "finding": "HTTP-проверка прошла: 1432 страниц, 26843 внутренних переходов, 3264 уникальных целей, ошибок — 0."
+      "finding": "HTTP-проверка прошла: 1432 страниц, 26894 внутренних переходов, 3264 уникальных целей, ошибок — 0."
     },
     {
       "level": "good",
@@ -296,7 +296,7 @@
     "Нельзя использовать реальные фото и логотипы без понятного права на публикацию."
   ],
   "priority_readiness": {
-    "generated_at": "2026-12-03T19:36:41.857Z",
+    "generated_at": "2026-12-03T19:42:28.106Z",
     "privacy_note": "Отчёт содержит только рабочие статусы и признаки доказательств. Контакты, закрытая переписка, содержимое ответов и приватные источники в него не включаются.",
     "stages": {
       "find_channel": {
@@ -344,17 +344,17 @@
     }
   },
   "technical_integrity": {
-    "generated_at": "2026-12-03T19:36:58.234Z",
+    "generated_at": "2026-12-03T19:42:47.469Z",
     "status": "passed",
     "status_label": "Проверка пройдена",
     "method": "Локальный HTTP-обход текущей сгенерированной версии",
     "report_url": "/data/public_link_integrity.json",
     "pages_indexed": 1432,
     "pages_checked": 1432,
-    "links_discovered": 38264,
-    "internal_links_checked": 26843,
+    "links_discovered": 38341,
+    "internal_links_checked": 26894,
     "unique_internal_targets": 3264,
-    "external_links_ignored": 7163,
+    "external_links_ignored": 7170,
     "protocol_links_ignored": 41,
     "failed": 0,
     "automation": {
@@ -404,9 +404,9 @@
     "validation_context": {
       "source": "github_actions",
       "workflow": "Generate TOS pages",
-      "run_id": "47186814545",
-      "run_number": "2124",
-      "commit_sha": "7a9a3479cba0f85771d58e9d8ca36f6dafc33e5a"
+      "run_id": "47187861167",
+      "run_number": "2126",
+      "commit_sha": "2312bc6c1f549eb2b022a63cd0e9375c2e4ea5ad"
     },
     "confirms": [
       "индексируемые страницы текущей сборки открываются по локальному HTTP",
@@ -422,7 +422,7 @@
     ]
   },
   "content_maturity": {
-    "generated_at": "2026-12-03T19:37:10.612Z",
+    "generated_at": "2026-12-03T19:42:58.258Z",
     "total_tos": 26,
     "with_substantive_content": 24,
     "with_verified_content": 22,

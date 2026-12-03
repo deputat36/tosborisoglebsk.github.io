@@ -19535,7 +19535,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "ulyanovka",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -19544,7 +19544,14 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "ulyanovka",
+      "bogana"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "28 августа на Дне села Ульяновка выступил ансамбль Боганского СДК; культурное сотрудничество территорий, а не отчёт о работе ТОС."
   },
   {
     "id": "vk-238997964-709",
@@ -28880,7 +28887,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "mahrovka",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -28889,7 +28896,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "mahrovka"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "4 августа в Махровском СДК прошло цирковое представление; событие территории, участие ТОС не установлено."
   },
   {
     "id": "vk-238997964-565",
@@ -29182,7 +29195,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "petrovskoe",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -29191,7 +29204,14 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "petrovskoe",
+      "kalinka"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "1 августа коллектив Петровского СДК выступил в посёлке Калинино; пример сотрудничества учреждений культуры двух территорий."
   },
   {
     "id": "vk-238997964-560",
@@ -36074,7 +36094,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "makashevka",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -36083,7 +36103,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "makashevka"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "17 июля в Макашевском СДК прошла программа о народных традициях; мероприятие учреждения культуры."
   },
   {
     "id": "vk-238997964-442",
@@ -36237,7 +36263,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "makashevka",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -36246,7 +36272,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "makashevka"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "18 июля Макашевский СДК совместно с Борисоглебским ВДПО провёл познавательно-игровую программу; не самостоятельное мероприятие ТОС."
   },
   {
     "id": "vk-238997964-440",
@@ -36305,7 +36337,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "mahrovka",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -36314,7 +36346,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "mahrovka"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "18 июля Махровский СДК совместно с Борисоглебским ВДПО провёл занятие по пожарной безопасности; событие территории."
   },
   {
     "id": "vk-238997964-439",
@@ -40327,7 +40365,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "makashevka",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -40336,7 +40374,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "makashevka"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "8 июля в Макашевском СДК прошёл семейный концерт; событие территории."
   },
   {
     "id": "vk-238997964-381",
@@ -40404,7 +40448,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "mahrovka",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -40413,7 +40457,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "mahrovka"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Сотрудники Махровского СДК поздравили семейные пары села; публикация о жизни территории, роль ТОС не установлена."
   },
   {
     "id": "vk-238997964-380",
@@ -41304,7 +41354,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "gubari",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -41313,7 +41363,21 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "gubari",
+      "mirolyubie",
+      "tretyaki",
+      "makashevka"
+    ],
+    "editorial_links": [
+      {
+        "href": "/materials/partnerships/",
+        "label": "Как организовать совместное дело с партнёрами"
+      }
+    ],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "5 июля в Губаревском ДК выступили коллективы Миролюбия, Третьяков и Макашевки; одна публикация о межтерриториальном сотрудничестве учреждений культуры."
   },
   {
     "id": "vk-238997964-369",
@@ -41413,7 +41477,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "tretyaki",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -41422,7 +41486,14 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "tretyaki",
+      "makashevka"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "8 июля в Третьяковском КДЦ выступили местные артисты и участники художественной самодеятельности Макашевского ДК; событие двух территорий."
   },
   {
     "id": "vk-238997964-368",
@@ -49560,7 +49631,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "makashevka",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -49569,7 +49640,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "makashevka"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "18 июня в Макашевском СДК прошла экологическая викторина; событие территории."
   },
   {
     "id": "vk-238997964-238",
@@ -49613,7 +49690,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "makashevka",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -49622,7 +49699,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "makashevka"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "21 июня жители участвовали в памятной акции у мемориала в Макашевке; организатором ТОС не назван."
   },
   {
     "id": "vk-238997964-237",
@@ -51366,7 +51449,7 @@
       }
     ],
     "reposts": [],
-    "tos_slug": "",
+    "tos_slug": "gubari",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -51375,7 +51458,23 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "gubari",
+      "makashevka",
+      "gorelka",
+      "tretyaki",
+      "petrovskoe",
+      "kalinka"
+    ],
+    "editorial_links": [
+      {
+        "href": "/projects/practices/#mentor-meeting",
+        "label": "Как подготовиться к встрече с наставником"
+      }
+    ],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Автор описывает выездные встречи наставников с представителями сельских ТОС 20 июня; привязаны только названные территории из действующего каталога. Не подтверждает результаты будущих проектов."
   },
   {
     "id": "vk-238997964-207",
@@ -58217,7 +58316,7 @@
       }
     ],
     "reposts": [],
-    "tos_slug": "",
+    "tos_slug": "bogana",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -58226,7 +58325,20 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "bogana",
+      "mirolyubie",
+      "mahrovka"
+    ],
+    "editorial_links": [
+      {
+        "href": "/projects/practices/#mentor-meeting",
+        "label": "Как подготовиться к встрече с наставником"
+      }
+    ],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "6 июня команда наставников провела выездные встречи с активистами сельских территорий; привязка к названным территориям каталога не означает участие каждого жителя или подтверждение отдельного проекта."
   },
   {
     "id": "vk-238997964-104",
@@ -58754,7 +58866,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "makashevka",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -58763,7 +58875,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "makashevka"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "5 июня Макашевский СДК совместно со школьным лагерем провёл спортивную программу; событие территории."
   },
   {
     "id": "vk-238997964-97",
