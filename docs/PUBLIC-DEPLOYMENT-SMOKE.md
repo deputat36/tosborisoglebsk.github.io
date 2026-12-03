@@ -14,6 +14,7 @@
 - `https://tosborisoglebsk.ru/data/site_health.json` ↔ `data/site_health.json`;
 - `https://tosborisoglebsk.ru/actions-check/` ↔ `actions-check/index.html`;
 - `https://tosborisoglebsk.ru/sitemap.xml` ↔ `sitemap.xml`;
+- `/tos/`, `/tos/tretyaki/`, `/news/`, `/grants/` ↔ соответствующие `index.html` (каталог, контрольная карточка ТОС, новости и конкурсы);
 - `/favicon.ico`, `/favicon.png`, `/favicon.svg` и `/apple-touch-icon.png` на том же домене ↔ соответствующие корневые файлы.
 
 Для каждой обязательной цели проверяются:
@@ -50,11 +51,11 @@ Production-сеть проверяется:
 Зелёный smoke-run подтверждает, что:
 
 - custom domain доступен из GitHub Actions;
-- четыре ключевых файла совпадают с текущей рабочей веткой;
+- все обязательные контрольные файлы, включая каталог, контрольную карточку ТОС, новости и конкурсы, совпадают с текущей рабочей веткой;
 - TLS/redirect/HTTP-маршрут фактически отвечает;
 - опубликованная версия не является очевидно устаревшей относительно проверяемого checkout.
 
-Зелёный smoke-run не подтверждает:
+Зелёный smoke-run не подтверждает совпадение каждой отдельной страницы портала: проверяется контрольная выборка. Он также не подтверждает:
 
 - выбранную source branch в интерфейсе GitHub Pages;
 - настройки custom domain и HTTPS enforcement в Settings → Pages;
