@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T17:04:23.746Z",
+  "generated_at": "2026-12-03T17:07:14.610Z",
   "base_url": "http://127.0.0.1:4173",
   "concurrency": 8,
   "pages_indexed": 1432,
@@ -16,122 +16,122 @@
     {
       "route": "/chairperson/first-30-days/index.html",
       "status": 200,
-      "duration_ms": 1056,
+      "duration_ms": 1054,
       "bytes": 10359
     },
     {
       "route": "/action-routes/index.html",
       "status": 200,
-      "duration_ms": 51,
+      "duration_ms": 45,
       "bytes": 11056
-    },
-    {
-      "route": "/chairperson/conflicts/index.html",
-      "status": 200,
-      "duration_ms": 32,
-      "bytes": 10644
-    },
-    {
-      "route": "/chairperson/documents/index.html",
-      "status": 200,
-      "duration_ms": 32,
-      "bytes": 14177
     },
     {
       "route": "/calendar/index.html",
       "status": 200,
-      "duration_ms": 31,
+      "duration_ms": 28,
       "bytes": 25409
+    },
+    {
+      "route": "/chairperson/action-routes/index.html",
+      "status": 200,
+      "duration_ms": 23,
+      "bytes": 18440
+    },
+    {
+      "route": "/chairperson/documents/index.html",
+      "status": 200,
+      "duration_ms": 23,
+      "bytes": 14177
     },
     {
       "route": "/calendar/action-routes/index.html",
       "status": 200,
-      "duration_ms": 30,
+      "duration_ms": 21,
       "bytes": 18279
     },
     {
       "route": "/campaign/index.html",
       "status": 200,
-      "duration_ms": 30,
+      "duration_ms": 21,
       "bytes": 11759
     },
     {
-      "route": "/chairperson/action-routes/index.html",
+      "route": "/chairperson/conflicts/index.html",
       "status": 200,
-      "duration_ms": 28,
-      "bytes": 18440
+      "duration_ms": 21,
+      "bytes": 10644
+    },
+    {
+      "route": "/news/vk-238997964-905/index.html",
+      "status": 200,
+      "duration_ms": 16,
+      "bytes": 10509
+    },
+    {
+      "route": "/chairperson/meeting/index.html",
+      "status": 200,
+      "duration_ms": 14,
+      "bytes": 10629
     },
     {
       "route": "/news/vk-238997964-266/index.html",
       "status": 200,
-      "duration_ms": 13,
+      "duration_ms": 14,
       "bytes": 19487
     },
     {
-      "route": "/news/vk-238997964-273/index.html",
+      "route": "/chairperson/index.html",
+      "status": 200,
+      "duration_ms": 13,
+      "bytes": 26308
+    },
+    {
+      "route": "/chairperson/learning/index.html",
+      "status": 200,
+      "duration_ms": 13,
+      "bytes": 9980
+    },
+    {
+      "route": "/news/archive/9/index.html",
+      "status": 200,
+      "duration_ms": 13,
+      "bytes": 57263
+    },
+    {
+      "route": "/chairperson/project/index.html",
       "status": 200,
       "duration_ms": 12,
-      "bytes": 11848
+      "bytes": 17792
     },
     {
-      "route": "/chairperson/news/index.html",
+      "route": "/documents/templates/resident-appeals-register/index.html",
       "status": 200,
-      "duration_ms": 11,
-      "bytes": 7870
+      "duration_ms": 12,
+      "bytes": 11793
     },
     {
-      "route": "/create-tos/action-routes/index.html",
+      "route": "/news/bgo-tos-cultural-festival-win-2025/index.html",
       "status": 200,
-      "duration_ms": 11,
-      "bytes": 15095
+      "duration_ms": 12,
+      "bytes": 11337
     },
     {
-      "route": "/news/chkalovec-centr-prityazheniya-2024/index.html",
+      "route": "/news/vk-238997964-265/index.html",
       "status": 200,
-      "duration_ms": 11,
-      "bytes": 10207
+      "duration_ms": 12,
+      "bytes": 15848
     },
     {
-      "route": "/news/chkalovec-cvetik-semicvetik-2022/index.html",
+      "route": "/documents/templates/project-schedule/index.html",
       "status": 200,
       "duration_ms": 11,
-      "bytes": 10260
+      "bytes": 17871
     },
     {
-      "route": "/news/vk-238997964-27/index.html",
+      "route": "/news/vk-238997964-263/index.html",
       "status": 200,
       "duration_ms": 11,
-      "bytes": 17832
-    },
-    {
-      "route": "/news/vk-238997964-271/index.html",
-      "status": 200,
-      "duration_ms": 11,
-      "bytes": 21250
-    },
-    {
-      "route": "/news/vk-238997964-272/index.html",
-      "status": 200,
-      "duration_ms": 11,
-      "bytes": 20177
-    },
-    {
-      "route": "/news/vk-238997964-925/index.html",
-      "status": 200,
-      "duration_ms": 11,
-      "bytes": 17472
-    },
-    {
-      "route": "/news/vk-238997964-926/index.html",
-      "status": 200,
-      "duration_ms": 11,
-      "bytes": 13066
-    },
-    {
-      "route": "/news/vk-238997964-927/index.html",
-      "status": 200,
-      "duration_ms": 11,
-      "bytes": 21740
+      "bytes": 13966
     }
   ]
 }

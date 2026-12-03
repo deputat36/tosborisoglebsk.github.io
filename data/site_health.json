@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:04:19.200Z",
+  "generated_at": "2026-12-03T17:07:09.753Z",
   "site_url": "https://tosborisoglebsk.ru",
   "health_score": 0,
   "score_breakdown": {
@@ -25,7 +25,7 @@
     "происхождение публикаций и разделение содержательных материалов, стартовых заготовок и редакционных запросов"
   ],
   "catalog": {
-    "generated_at": "2026-12-03T17:04:32.982Z",
+    "generated_at": "2026-12-03T17:07:24.956Z",
     "stale_after_days": 180,
     "total_tos": 26,
     "high_priority": 4,
@@ -296,7 +296,7 @@
     "Нельзя использовать реальные фото и логотипы без понятного права на публикацию."
   ],
   "priority_readiness": {
-    "generated_at": "2026-12-03T17:04:11.867Z",
+    "generated_at": "2026-12-03T17:07:01.385Z",
     "privacy_note": "Отчёт содержит только рабочие статусы и признаки доказательств. Контакты, закрытая переписка, содержимое ответов и приватные источники в него не включаются.",
     "stages": {
       "find_channel": {
@@ -344,7 +344,7 @@
     }
   },
   "technical_integrity": {
-    "generated_at": "2026-12-03T17:04:23.746Z",
+    "generated_at": "2026-12-03T17:07:14.610Z",
     "status": "passed",
     "status_label": "Проверка пройдена",
     "method": "Локальный HTTP-обход текущей сгенерированной версии",
@@ -404,9 +404,9 @@
     "validation_context": {
       "source": "github_actions",
       "workflow": "Generate TOS pages",
-      "run_id": "47157980252",
-      "run_number": "2098",
-      "commit_sha": "f4d0429c29f397058056065c69b27fc959207fec"
+      "run_id": "47158558252",
+      "run_number": "2100",
+      "commit_sha": "2c7984c6b0cec0b372a5c0365ec9754f4760e545"
     },
     "confirms": [
       "индексируемые страницы текущей сборки открываются по локальному HTTP",
@@ -422,7 +422,7 @@
     ]
   },
   "content_maturity": {
-    "generated_at": "2026-12-03T17:04:32.982Z",
+    "generated_at": "2026-12-03T17:07:24.956Z",
     "total_tos": 26,
     "with_substantive_content": 24,
     "with_verified_content": 22,
