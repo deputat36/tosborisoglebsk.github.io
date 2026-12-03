@@ -1537,7 +1537,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "mahrovka",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -1546,7 +1546,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.840Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "mahrovka"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Юбилей села Махровка; связь с ТОС указана в подписи сообщества. Организатор праздника отдельно не подтверждён."
   },
   {
     "id": "vk-238997964-983",
@@ -3048,7 +3054,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "bogana",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -3057,7 +3063,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.840Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "bogana"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Фольклорные посиделки «Берегиня»: культурная жизнь территории, не установлен самостоятельный вклад ТОС."
   },
   {
     "id": "vk-238997964-962",
@@ -7059,7 +7071,7 @@
       }
     ],
     "reposts": [],
-    "tos_slug": "",
+    "tos_slug": "bogana",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -7068,7 +7080,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.840Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "bogana"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Поздравление жителей Боганы от ТОСов округа; не подтверждает организацию юбилейных мероприятий самим ТОС."
   },
   {
     "id": "vk-238997964-900",
@@ -10082,7 +10100,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "tretyaki",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -10091,7 +10109,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "tretyaki"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Общесельский субботник на кладбище 3 октября; сообщество связывает его с трудовым десантом ТОС, состав участников не установлен."
   },
   {
     "id": "vk-238997964-853",
@@ -10415,7 +10439,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "gubari",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -10424,7 +10448,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "gubari"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Акция ко Дню пожилого человека на базе Губаревского СДК; событие территории, не установлен вклад ТОС."
   },
   {
     "id": "vk-238997964-849",
@@ -11069,7 +11099,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "petrovskoe",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -11078,7 +11108,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "petrovskoe"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Праздник ко Дню пожилого человека в Петровском СДК; культурная жизнь территории."
   },
   {
     "id": "vk-238997964-837",
@@ -20951,7 +20987,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "pervomayskiy",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -20960,7 +20996,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "pervomayskiy"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Материал о роднике и истории Чигорака, опубликованный как новость ТОС «Первомайский»; не подтверждает благоустройство родника силами ТОС."
   },
   {
     "id": "vk-238997964-684",
@@ -25561,7 +25603,7 @@
     ],
     "attachments": [],
     "reposts": [],
-    "tos_slug": "",
+    "tos_slug": "mirolyubie",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -25570,7 +25612,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "mirolyubie"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Сообщение сообщества о результате проекта ТОС. Из короткого текста нельзя определить конкретный объект и этап работ."
   },
   {
     "id": "vk-238997964-611",
@@ -25660,7 +25708,7 @@
     ],
     "attachments": [],
     "reposts": [],
-    "tos_slug": "",
+    "tos_slug": "mirolyubie",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -25669,7 +25717,13 @@
     "vk_edited": 1786701544,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "mirolyubie"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Сообщение о работах ТОС; конкретный этап и объём работ из текста не установлены."
   },
   {
     "id": "vk-238997964-610",
@@ -29895,7 +29949,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "petrovskoe",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -29904,7 +29958,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "petrovskoe"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Выездная концертная программа коллектива Петровского СДК; соседские связи и культурная жизнь, не доказательство организации ТОС."
   },
   {
     "id": "vk-238997964-547",
@@ -43206,7 +43266,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "chkalovec",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -43215,7 +43275,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "chkalovec"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Акварельный пленэр «Летний пейзаж» в КДЦ, отнесённый сообществом к культурно-досуговой жизни ТОС; роль ТОС не установлена."
   },
   {
     "id": "vk-238997964-331",
@@ -43446,7 +43512,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "tretyaki",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -43455,7 +43521,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "tretyaki"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Выступление коллектива Третьяковского КДЦ на юбилее соседнего СНТ «Хопёрские дали»; пример добрососедства, не отчёт о работе ТОС."
   },
   {
     "id": "vk-238997964-328",
@@ -45677,7 +45749,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "makashevka",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -45686,7 +45758,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "makashevka"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Цирковое представление «Карнавал приключений» в Макашевском СДК; событие территории."
   },
   {
     "id": "vk-238997964-288",
@@ -47769,7 +47847,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "makashevka",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -47778,7 +47856,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "makashevka"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Лекция о профилактике детского травматизма в Макашевском СДК; событие территории, не собственный проект ТОС."
   },
   {
     "id": "gubari-v-rabochiy-polden-2026",
@@ -51112,7 +51196,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "tretyaki",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -51121,7 +51205,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "tretyaki"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Кинопоказ в Третьяковском КДЦ; культурная жизнь территории."
   },
   {
     "id": "vk-238997964-206",
@@ -51813,7 +51903,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "gubari",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -51822,7 +51912,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "gubari"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Детский творческий мастер-класс «Нескучное лето» в доме культуры; событие территории."
   },
   {
     "id": "vk-238997964-197",
@@ -52101,7 +52197,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "bogana",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -52110,7 +52206,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "bogana"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Помощь участника объединения «Серебряные волонтёры» в уходе за территорией СДК; не приписывается ТОС."
   },
   {
     "id": "vk-238997964-191",
@@ -53078,7 +53180,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "tretyaki",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -53087,7 +53189,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "tretyaki"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Концертная программа ко Дню России; в публикации отмечены жители территории, организатор ТОС не установлен."
   },
   {
     "id": "vk-238997964-176",
@@ -53398,7 +53506,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "gorelka",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -53407,7 +53515,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "gorelka"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Выставка декоративно-прикладного творчества в Горельском СДК; культурная жизнь территории."
   },
   {
     "id": "vk-238997964-171",
@@ -53959,7 +54073,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "tretyaki",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -53968,7 +54082,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "tretyaki"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Мастер-класс «Тарелка из глины» в Третьяковском КДЦ; культурная жизнь территории."
   },
   {
     "id": "vk-238997964-168",
@@ -54531,7 +54651,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "mirolyubie",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -54540,7 +54660,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "mirolyubie"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Выступление артистов Миролюбского СДК в Борисоглебске; культурное представительство территории, не самостоятельный проект ТОС."
   },
   {
     "id": "vk-238997964-161",
@@ -54741,7 +54867,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "gorelka",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -54750,7 +54876,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "gorelka"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Флешмоб ко Дню России в Горельском СДК; событие территории."
   },
   {
     "id": "vk-238997964-157",
@@ -55186,7 +55318,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "tretyaki",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -55195,7 +55327,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "tretyaki"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Познавательный час о летней безопасности в Третьяковском КДЦ; событие территории."
   },
   {
     "id": "vk-238997964-151",
@@ -55363,7 +55501,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "bogana",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -55372,7 +55510,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "bogana"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Викторина для пришкольного лагеря, проведённая культорганизатором Боганского СДК; не приписывается ТОС."
   },
   {
     "id": "vk-238997964-149",
@@ -56827,7 +56971,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "gubari",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -56836,7 +56980,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "gubari"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Мастер-класс ко Дню России в Губаревском СДК; событие территории."
   },
   {
     "id": "vk-238997964-124",
@@ -57897,7 +58047,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "makashevka",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -57906,7 +58056,13 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "makashevka"
+    ],
+    "editorial_links": [],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Викторина «Волна воображения» в Макашевском СДК совместно с пришкольным лагерем; событие территории."
   },
   {
     "id": "vk-238997964-103",
