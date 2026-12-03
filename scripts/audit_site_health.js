@@ -203,4 +203,42 @@ function main() {
   console.log(`Site health OK: ${data.pages.total} pages, score ${data.health_score}, ${readiness.summary.total} readiness cards`);
 }
 
+function auditHealthPresentation() {
+  const assert = require('node:assert/strict');
+  const vm = require('node:vm');
+  const source = fs.readFileSync(path.join(ROOT, 'assets/js/site-health.js'), 'utf8');
+  assert.match(source, /loadSiteHealth\(\);\s*$/);
+  const context = vm.createContext({});
+  vm.runInContext(source.replace(/loadSiteHealth\(\);\s*$/, ''), context);
+  const summary = {};
+  const technical = {};
+  const full = {
+    health_score: 0,
+    catalog: { total_tos: 26, verified_count: 0, partial_count: 0, needs_review_count: 26 },
+    pages: { public: 1442, seo_warnings_count: 0, broken_internal_links_count: 0 },
+    broken_internal_links: [], seo_warnings: []
+  };
+  context.renderSummary(full, summary);
+  assert.match(summary.innerHTML, /0 \/ 100/);
+  assert.match(summary.innerHTML, /Требуют проверки: 26/);
+  assert.match(summary.innerHTML, /Внутренние ссылки<\/span><h3>0<\/h3>/);
+  assert.match(summary.innerHTML, /SEO-основа<\/span><h3>0<\/h3>/);
+  context.renderTechnical(full, technical);
+  assert.match(technical.innerHTML, /Битые внутренние ссылки в отчёте не найдены/);
+  const fallback = context.fallbackReportFromTosAudit({ summary: full.catalog, items: [] });
+  assert.equal(fallback.health_score, null);
+  context.renderSummary(fallback, summary);
+  assert.match(summary.innerHTML, /Нет данных/);
+  assert.match(summary.innerHTML, /Внутренние ссылки<\/span><h3>—<\/h3>/);
+  assert.match(summary.innerHTML, /SEO-основа<\/span><h3>—<\/h3>/);
+  context.renderTechnical(fallback, technical);
+  assert.match(technical.innerHTML, /Технический отчёт недоступен/);
+  assert.doesNotMatch(technical.innerHTML, /не найдены|в отчёте нет/);
+  context.renderTechnical({ pages: {}, broken_internal_links: [], seo_warnings: [] }, technical);
+  assert.match(technical.innerHTML, /отсутствуют или неполны/);
+  assert.doesNotMatch(technical.innerHTML, /не найдены|в отчёте нет/);
+  console.log('Site health presentation OK: full, fallback and incomplete reports');
+}
+
 main();
+auditHealthPresentation();
