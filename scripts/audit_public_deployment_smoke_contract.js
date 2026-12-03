@@ -82,6 +82,10 @@ for (const token of [
   "localPath: 'actions-check/index.html'",
   "localPath: 'sitemap.xml'",
   "id: 'github-pages-alias'",
+  "['tos-catalog', 'tos/']",
+  "['tos-tretyaki', 'tos/tretyaki/']",
+  "['news', 'news/']",
+  "['grants', 'grants/']",
   'Published content hash does not match repository file',
   'blockingFailures.length === 0',
   'PUBLIC_DEPLOYMENT_ATTEMPTS',
@@ -107,6 +111,7 @@ for (const token of [
   'A stale first response must recover on retry',
   'A repository hash mismatch must fail',
   'Optional alias failure must remain a warning',
+  'A stale TOS detail page must fail',
   'Public deployment smoke self-test OK'
 ]) requireToken(test, token, 'public deployment self-test');
 
