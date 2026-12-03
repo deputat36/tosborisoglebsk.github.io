@@ -365,7 +365,8 @@ function main() {
       mode: currentItem.mode,
       ...imageComparison
     };
-    return applyReviewedRaster(applyApprovedCaseDelta(comparison, approvedCaseDeltas.get(currentItem.case_id)), baselineItem);
+    const reviewedPng = baselineItem.reviewed_raster_edge ? PNG.sync.read(fs.readFileSync(currentPath)) : undefined;
+    return applyReviewedRaster(applyApprovedCaseDelta(comparison, approvedCaseDeltas.get(currentItem.case_id)), baselineItem, reviewedPng);
   });
 
   const missingCurrentCases = baselineManifest.results
