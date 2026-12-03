@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:18:19.019Z",
+  "generated_at": "2026-12-03T19:36:50.914Z",
   "budgets": {
     "css_file_bytes": 256000,
     "js_file_bytes": 256000,
@@ -21,7 +21,7 @@
     "asset_files": 169,
     "over_budget_assets": 0,
     "total_css_bytes": 126936,
-    "total_js_bytes": 1043325,
+    "total_js_bytes": 1044653,
     "total_image_bytes": 150579,
     "total_css_over_budget": false,
     "total_js_over_budget": false
@@ -123,7 +123,7 @@
       "path": "assets/js/site-health.js",
       "group": "js",
       "extension": ".js",
-      "size_bytes": 16461,
+      "size_bytes": 17789,
       "over_budget": false
     },
     {
