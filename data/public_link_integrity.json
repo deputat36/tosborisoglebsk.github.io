@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T08:41:53.658Z",
+  "generated_at": "2026-12-03T11:13:28.600Z",
   "base_url": "http://127.0.0.1:4173",
   "concurrency": 8,
   "pages_indexed": 1432,
@@ -14,124 +14,124 @@
   "failures": [],
   "slowest_pages": [
     {
-      "route": "/news/send-news-makashevka-2026/index.html",
-      "status": 200,
-      "duration_ms": 1056,
-      "bytes": 9118
-    },
-    {
       "route": "/chairperson/first-30-days/index.html",
       "status": 200,
-      "duration_ms": 1034,
+      "duration_ms": 1054,
       "bytes": 10359
-    },
-    {
-      "route": "/tos/index.html",
-      "status": 200,
-      "duration_ms": 1033,
-      "bytes": 16776
     },
     {
       "route": "/action-routes/index.html",
       "status": 200,
-      "duration_ms": 51,
+      "duration_ms": 42,
       "bytes": 11056
-    },
-    {
-      "route": "/chairperson/documents/index.html",
-      "status": 200,
-      "duration_ms": 28,
-      "bytes": 14177
-    },
-    {
-      "route": "/chairperson/action-routes/index.html",
-      "status": 200,
-      "duration_ms": 27,
-      "bytes": 18440
-    },
-    {
-      "route": "/chairperson/conflicts/index.html",
-      "status": 200,
-      "duration_ms": 27,
-      "bytes": 10644
-    },
-    {
-      "route": "/news/vk-238997964-95/index.html",
-      "status": 200,
-      "duration_ms": 26,
-      "bytes": 9860
-    },
-    {
-      "route": "/calendar/index.html",
-      "status": 200,
-      "duration_ms": 25,
-      "bytes": 25409
     },
     {
       "route": "/campaign/index.html",
       "status": 200,
-      "duration_ms": 25,
+      "duration_ms": 22,
       "bytes": 11759
     },
     {
-      "route": "/news/vk-238997964-950/index.html",
+      "route": "/chairperson/action-routes/index.html",
       "status": 200,
-      "duration_ms": 25,
-      "bytes": 18896
+      "duration_ms": 22,
+      "bytes": 18440
+    },
+    {
+      "route": "/chairperson/documents/index.html",
+      "status": 200,
+      "duration_ms": 20,
+      "bytes": 14177
+    },
+    {
+      "route": "/calendar/index.html",
+      "status": 200,
+      "duration_ms": 19,
+      "bytes": 25409
+    },
+    {
+      "route": "/chairperson/conflicts/index.html",
+      "status": 200,
+      "duration_ms": 19,
+      "bytes": 10644
     },
     {
       "route": "/calendar/action-routes/index.html",
       "status": 200,
-      "duration_ms": 24,
+      "duration_ms": 18,
       "bytes": 18279
     },
     {
-      "route": "/news/vk-238997964-949/index.html",
+      "route": "/news/vk-238997964-946/index.html",
       "status": 200,
-      "duration_ms": 24,
-      "bytes": 9932
+      "duration_ms": 18,
+      "bytes": 17158
     },
     {
-      "route": "/news/vk-238997964-952/index.html",
+      "route": "/documents/templates/project-schedule/index.html",
       "status": 200,
-      "duration_ms": 24,
-      "bytes": 16124
-    },
-    {
-      "route": "/news/vk-238997964-948/index.html",
-      "status": 200,
-      "duration_ms": 23,
-      "bytes": 16427
-    },
-    {
-      "route": "/news/vk-238997964-951/index.html",
-      "status": 200,
-      "duration_ms": 23,
-      "bytes": 13868
-    },
-    {
-      "route": "/chairperson/index.html",
-      "status": 200,
-      "duration_ms": 19,
-      "bytes": 26308
+      "duration_ms": 14,
+      "bytes": 17871
     },
     {
       "route": "/chairperson/learning/index.html",
       "status": 200,
-      "duration_ms": 16,
+      "duration_ms": 11,
       "bytes": 9980
-    },
-    {
-      "route": "/chairperson/news/index.html",
-      "status": 200,
-      "duration_ms": 15,
-      "bytes": 7870
     },
     {
       "route": "/chairperson/meeting/index.html",
       "status": 200,
-      "duration_ms": 14,
+      "duration_ms": 11,
       "bytes": 10629
+    },
+    {
+      "route": "/chairperson/news/index.html",
+      "status": 200,
+      "duration_ms": 11,
+      "bytes": 7870
+    },
+    {
+      "route": "/documents/index.html",
+      "status": 200,
+      "duration_ms": 11,
+      "bytes": 16144
+    },
+    {
+      "route": "/news/vk-238997964-286/index.html",
+      "status": 200,
+      "duration_ms": 11,
+      "bytes": 14471
+    },
+    {
+      "route": "/news/vk-238997964-945/index.html",
+      "status": 200,
+      "duration_ms": 11,
+      "bytes": 16167
+    },
+    {
+      "route": "/data-quality/index.html",
+      "status": 200,
+      "duration_ms": 10,
+      "bytes": 10090
+    },
+    {
+      "route": "/documents/templates/tos-creation-kit/index.html",
+      "status": 200,
+      "duration_ms": 10,
+      "bytes": 8457
+    },
+    {
+      "route": "/documents/templates/tos-founding-announcement/index.html",
+      "status": 200,
+      "duration_ms": 10,
+      "bytes": 5014
+    },
+    {
+      "route": "/documents/templates/tos-founding-decisions/index.html",
+      "status": 200,
+      "duration_ms": 10,
+      "bytes": 5314
     }
   ]
 }
