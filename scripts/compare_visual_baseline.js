@@ -467,6 +467,10 @@ function main() {
   console.log(`Visual comparison: ${report.summary.pixel_equivalent}/${report.summary.cases_compared} equivalent, ${report.summary.pixel_identical} exact, ${report.summary.subpixel_equivalent} subpixel, ${report.summary.broad_subpixel_equivalent} broad-subpixel, ${report.summary.approved_case_delta} approved-case`);
 
   if (missingCurrentCases.length || changedCases.length || comparisons.length !== baselineManifest.results.length) {
+    for (const item of changedCases) {
+      console.error(`Changed visual case: ${item.case_id} ${item.route} | ${item.theme} | ${item.interaction} | reason=${item.equivalence_reason}; significant=${item.significant_changed_pixels ?? 'size mismatch'}; raw=${item.changed_pixels ?? 'unknown'}`);
+    }
+    for (const id of missingCurrentCases) console.error(`Missing visual case: ${id}`);
     throw new Error(`Visual regression detected: changed=${changedCases.length}, missing=${missingCurrentCases.length}`);
   }
 }
