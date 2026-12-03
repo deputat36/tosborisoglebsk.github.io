@@ -26,7 +26,7 @@ for (const item of links.entries) {
   if (item.headline) {
     assert.equal(actual.title,item.headline.title,'Reviewed title is used in generated news');
     assert.equal(actual.editorial_original_title,item.headline.original_title,'Original title is retained');
-    assert.equal(headlineSignature(actual),item.headline.signature,'Reviewed source fingerprint matches');
+    assert.equal(headlineSignature(actual),item.headline.source_text_fingerprint,'Reviewed source fingerprint matches');
     assert.deepEqual(applyReviewedHeadline(actual,item.headline),actual,'Headline overlay is idempotent');
     assert.equal(applyReviewedHeadline(actual,null).title,item.headline.original_title,'Removing review restores original title');
     const changed = {...actual,text:[...(actual.text || []),'Новый текст автора']};
