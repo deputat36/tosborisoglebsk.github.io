@@ -26,7 +26,7 @@ function applyReviewedHeadline(item, review) {
     result.title = editorial_original_title;
   }
   if (!review || result.source_unavailable || result.unavailable_only ||
-      result.title !== review.original_title || headlineSignature(result) !== review.signature ||
+      result.title !== review.original_title || headlineSignature(result) !== review.source_text_fingerprint ||
       typeof review.title !== 'string' || !review.title.trim() || review.title.length > 100) return result;
   return {...result, title: review.title, editorial_original_title: result.title, editorial_applied_title: review.title};
 }
