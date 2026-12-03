@@ -40,6 +40,18 @@ function main() {
     throw new Error('Done pages content audit failed:\ndata/done.json must be an array');
   }
 
+  const fallback = indexHtml.match(/<!-- collection:done-list:start -->([\s\S]*?)<!-- collection:done-list:end -->/)?.[1] || '';
+  const substantive = doneItems.filter(item => item.status !== 'draft' && (item.content_origin || (String(item.id).startsWith('result-archive-needed-') ? 'request' : 'editorial')) !== 'request');
+  const actualCount = (fallback.match(/class="list-item done-story"/g) || []).length;
+  if (actualCount !== substantive.length) errors.push('done fallback: expected ' + substantive.length + ' substantive stories, got ' + actualCount);
+  if (!indexHtml.includes('<!-- collection:done-summary:start -->')) errors.push('done fallback summary missing');
+  if (fallback.includes('data-content-origin="request"')) errors.push('done fallback must not include editorial requests');
+  for (const item of substantive) expectIncludes(errors, 'done fallback', fallback, 'href="/done/' + item.id + '/"', 'missing substantive result ' + item.id);
+  for (const id of ['search','type-filter','tos-filter','year-filter','status-filter','origin-filter','reset-filters']) {
+    const tag = indexHtml.match(new RegExp('<(?:input|select|button)[^>]*id="done-' + id + '"[^>]*>'))?.[0] || '';
+    if (!/\bdisabled\b/.test(tag)) errors.push('done fallback: control must start disabled: ' + id);
+  }
+
   const tosSlugs = new Set(Array.isArray(toses) ? toses.map((tos) => tos.slug).filter(Boolean) : []);
 
   expectIncludes(errors, 'done index', indexHtml, '<html lang="ru">', 'page must declare Russian language');
