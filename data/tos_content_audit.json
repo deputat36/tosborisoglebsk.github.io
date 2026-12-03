@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-12-03T19:03:41.215Z",
+    "generated_at": "2026-12-03T19:18:33.789Z",
     "stale_after_days": 180,
     "total_tos": 26,
     "high_priority": 4,
@@ -1001,14 +1001,14 @@
         "Проекты"
       ],
       "linked": {
-        "news": 48,
+        "news": 49,
         "done": 6,
         "needs": 0,
         "projects": 0,
         "events": 0
       },
       "linked_all": {
-        "news": 49,
+        "news": 50,
         "done": 6,
         "needs": 0,
         "projects": 0,
@@ -1024,7 +1024,7 @@
       "linked_origins": {
         "news": {
           "verified": 0,
-          "editorial": 48,
+          "editorial": 49,
           "starter": 0,
           "request": 1
         },
@@ -1253,14 +1253,14 @@
         "Потребности"
       ],
       "linked": {
-        "news": 45,
+        "news": 46,
         "done": 2,
         "needs": 0,
         "projects": 3,
         "events": 0
       },
       "linked_all": {
-        "news": 46,
+        "news": 47,
         "done": 2,
         "needs": 1,
         "projects": 3,
@@ -1276,7 +1276,7 @@
       "linked_origins": {
         "news": {
           "verified": 2,
-          "editorial": 43,
+          "editorial": 44,
           "starter": 0,
           "request": 1
         },
@@ -1421,14 +1421,14 @@
         "Потребности"
       ],
       "linked": {
-        "news": 14,
+        "news": 15,
         "done": 1,
         "needs": 0,
         "projects": 2,
         "events": 0
       },
       "linked_all": {
-        "news": 15,
+        "news": 16,
         "done": 1,
         "needs": 1,
         "projects": 2,
@@ -1444,7 +1444,7 @@
       "linked_origins": {
         "news": {
           "verified": 1,
-          "editorial": 13,
+          "editorial": 14,
           "starter": 0,
           "request": 1
         },
@@ -1673,14 +1673,14 @@
         "Потребности"
       ],
       "linked": {
-        "news": 40,
+        "news": 42,
         "done": 5,
         "needs": 0,
         "projects": 5,
         "events": 0
       },
       "linked_all": {
-        "news": 40,
+        "news": 42,
         "done": 5,
         "needs": 1,
         "projects": 5,
@@ -1696,7 +1696,7 @@
       "linked_origins": {
         "news": {
           "verified": 5,
-          "editorial": 35,
+          "editorial": 37,
           "starter": 0,
           "request": 0
         },

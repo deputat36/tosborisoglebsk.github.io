@@ -417,7 +417,16 @@
     "tos_slugs": [
       "chkalovec"
     ],
-    "editorial_links": [],
+    "editorial_links": [
+      {
+        "href": "/projects/practices/#grant-team",
+        "label": "Как подготовить заявку командой"
+      },
+      {
+        "href": "/materials/grant-application-guide/",
+        "label": "Инструкция по конкурсной заявке"
+      }
+    ],
     "editorial_checked_at": "2026-12-03",
     "relation_note": "Председатель ТОС «Чкаловец» поделилась оценкой обучающего семинара по грантовым заявкам; организатором встречи ТОС не назван."
   },
@@ -4096,7 +4105,12 @@
     "tos_slugs": [
       "tretyaki"
     ],
-    "editorial_links": [],
+    "editorial_links": [
+      {
+        "href": "/projects/practices/#trees-and-care",
+        "label": "Как организовать посадку и уход"
+      }
+    ],
     "editorial_checked_at": "2026-12-03",
     "relation_note": "21 октября сотрудники Третьяковского КДЦ, лесничества и жители участвовали в посадке леса; не приписывается ТОС."
   },
@@ -6983,7 +6997,12 @@
     "tos_slugs": [
       "tretyaki"
     ],
-    "editorial_links": [],
+    "editorial_links": [
+      {
+        "href": "/projects/practices/#trees-and-care",
+        "label": "Как организовать посадку и уход"
+      }
+    ],
     "editorial_checked_at": "2026-12-03",
     "relation_note": "14 октября сотрудники КДЦ, Песковского лесничества и жители Третьяков участвовали в посадке леса; событие территории."
   },
@@ -7726,7 +7745,16 @@
     "tos_slugs": [
       "chkalovec"
     ],
-    "editorial_links": [],
+    "editorial_links": [
+      {
+        "href": "/projects/practices/#mentor-meeting",
+        "label": "Как подготовиться к встрече с наставником"
+      },
+      {
+        "href": "/materials/tos-mentoring-and-peer-support/",
+        "label": "Схема наставничества"
+      }
+    ],
     "editorial_checked_at": "2026-12-03",
     "relation_note": "Мини-интервью ОАТОС с председателем ТОС «Чкаловец» о наставничестве и развитии движения."
   },
@@ -8382,7 +8410,12 @@
     "tos_slugs": [
       "gorelka"
     ],
-    "editorial_links": [],
+    "editorial_links": [
+      {
+        "href": "/projects/practices/#village-digest",
+        "label": "Как информировать жителей через стенд и другие каналы"
+      }
+    ],
     "editorial_checked_at": "2026-12-03",
     "relation_note": "Горельский СДК сообщил об установке доски объявлений в центре села; исполнитель работ не указан."
   },
@@ -8501,7 +8534,12 @@
     "tos_slugs": [
       "tretyaki"
     ],
-    "editorial_links": [],
+    "editorial_links": [
+      {
+        "href": "/projects/practices/#regular-meetings",
+        "label": "Как организовать регулярные встречи"
+      }
+    ],
     "editorial_checked_at": "2026-12-03",
     "relation_note": "Оздоровительное мероприятие «Будем здоровы!» в Третьяковском КДЦ; событие территории."
   },
@@ -9226,7 +9264,12 @@
     "tos_slugs": [
       "chkalovec"
     ],
-    "editorial_links": [],
+    "editorial_links": [
+      {
+        "href": "/projects/practices/#mentor-meeting",
+        "label": "Как использовать опыт наставника"
+      }
+    ],
     "editorial_checked_at": "2026-12-03",
     "relation_note": "Публикация «Глас-Медиа» о победе председателя ТОС «Чкаловец» в конкурсе наставников; это освещение того же награждения 2 октября, что и в публикации администрации."
   },
@@ -9412,7 +9455,12 @@
     "tos_slugs": [
       "chkalovec"
     ],
-    "editorial_links": [],
+    "editorial_links": [
+      {
+        "href": "/projects/practices/#mentor-meeting",
+        "label": "Как подготовить рабочую встречу с наставником"
+      }
+    ],
     "editorial_checked_at": "2026-12-03",
     "relation_note": "Сообщение администрации о победе председателя ТОС «Чкаловец» в номинации «Лучший наставник ТОС Воронежской области»; то же награждение 2 октября."
   },
@@ -12404,7 +12452,12 @@
     "tos_slugs": [
       "tretyaki"
     ],
-    "editorial_links": [],
+    "editorial_links": [
+      {
+        "href": "/projects/practices/#regular-meetings",
+        "label": "Как организовать регулярные встречи"
+      }
+    ],
     "editorial_checked_at": "2026-12-03",
     "relation_note": "Спортивное мероприятие «Будем здоровы» 23 сентября в Третьяковском КДЦ; событие территории."
   },
@@ -13141,7 +13194,12 @@
       "makashevka",
       "tretyaki"
     ],
-    "editorial_links": [],
+    "editorial_links": [
+      {
+        "href": "/materials/partnerships/",
+        "label": "Как организовать совместное дело с партнёрами"
+      }
+    ],
     "editorial_checked_at": "2026-12-03",
     "relation_note": "Благотворительная акция «Белый цветок» в Губарях с участием коллективов трёх сельских домов культуры; единая публикация о сотрудничестве территорий, не отчёт о работе ТОС."
   },
@@ -16516,7 +16574,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "chkalovec",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -16525,7 +16583,22 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.841Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "chkalovec"
+    ],
+    "editorial_links": [
+      {
+        "href": "/projects/practices/#neighbour-day",
+        "label": "Как объединить соседей вокруг общего дела"
+      },
+      {
+        "href": "/done/chkalovec-many-projects/",
+        "label": "История развития двора"
+      }
+    ],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Публикация описывает опыт объединения жителей и благоустройства двора «Чкаловца»; не отдельный новый завершённый проект."
   },
   {
     "id": "vk-238997964-755",
@@ -61198,7 +61271,7 @@
         ]
       }
     ],
-    "tos_slug": "",
+    "tos_slug": "chkalovec",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -61207,7 +61280,18 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.842Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "chkalovec"
+    ],
+    "editorial_links": [
+      {
+        "href": "/projects/practices/#neighbour-day",
+        "label": "Как организовать День соседей"
+      }
+    ],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Рассказ участника о Дне соседей в «Чкаловце» и истории становления ТОС; не новый результат благоустройства."
   },
   {
     "id": "vk-238997964-58",
@@ -63866,7 +63950,7 @@
     ],
     "attachments": [],
     "reposts": [],
-    "tos_slug": "",
+    "tos_slug": "gorelka",
     "external": true,
     "imported_from": "vk",
     "content_origin": "editorial",
@@ -63875,7 +63959,24 @@
     "vk_edited": 0,
     "imported_at": "2026-11-13T11:05:19.842Z",
     "source_unavailable": false,
-    "unavailable_only": false
+    "unavailable_only": false,
+    "tos_slugs": [
+      "gorelka",
+      "mirolyubie",
+      "petrovskoe"
+    ],
+    "editorial_links": [
+      {
+        "href": "/materials/grant-application-guide/",
+        "label": "Как проверить условия конкурса и подготовить заявку"
+      },
+      {
+        "href": "/projects/practices/#grant-team",
+        "label": "Как подготовить заявку командой"
+      }
+    ],
+    "editorial_checked_at": "2026-12-03",
+    "relation_note": "Поздравление трёх ТОС с победой в грантовом конкурсе; публикация не подтверждает завершение работ или перечисление средств."
   },
   {
     "id": "vk-238997964-20",
