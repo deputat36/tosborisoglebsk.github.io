@@ -46,10 +46,11 @@ function doneReviewTag(item) {
 
 async function loadDoneData() {
   const [done, toses] = await Promise.all([
-    fetch('/data/done.json', { cache: 'no-store' }).then((response) => response.ok ? response.json() : []),
+    fetch('/data/done.json', { cache: 'no-store' }).then((response) => { if (!response.ok) throw new Error('Results unavailable'); return response.json(); }),
     fetch('/data/toses.json', { cache: 'no-store' }).then((response) => response.ok ? response.json() : []).catch(() => [])
   ]);
-  return { done: done.filter(donePublished), toses };
+  if (!Array.isArray(done)) throw new Error('Invalid results data');
+  return { done: done.filter(donePublished), toses: Array.isArray(toses) ? toses : [] };
 }
 
 function doneTosName(slug, toses) {
@@ -102,6 +103,8 @@ async function renderDone() {
     if (controls.year) controls.year.innerHTML = '<option value="">Все годы</option>' + years.map((value) => `<option>${doneEsc(value)}</option>`).join('');
 
     doneCore.applyControls(doneCore.parseState(window.location.search, doneFields), controls);
+    Object.values(controls).forEach(control => { if (control) control.disabled = false; });
+    if (reset) reset.disabled = false;
 
     function apply(sync = true) {
       const state = doneCore.readControls(controls);
@@ -143,8 +146,13 @@ async function renderDone() {
     });
     apply(true);
   } catch (error) {
-    root.innerHTML = '<div class="empty">Раздел не загрузился. Проверьте data/done.json</div>';
-    if (statusText) statusText.textContent = 'Ошибка загрузки историй результата.';
+    Object.values(controls).forEach(control => { if (control) control.disabled = true; });
+    if (reset) reset.disabled = true;
+    // Do not discard the generated list if the live feed is unavailable.
+    if (!root.querySelector('.done-story') && !root.querySelector('[data-done-empty-fallback]')) {
+      root.innerHTML = '<div class="empty">Истории временно недоступны. Попробуйте обновить страницу.</div>';
+    }
+    if (statusText) statusText.textContent = 'Не удалось обновить список. Показана сохранённая версия без фильтрации.';
   }
 }
 
