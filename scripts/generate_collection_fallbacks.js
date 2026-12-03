@@ -28,6 +28,20 @@ function main(){
  const api=vm.runInContext('({newsCard,newsDefaultVisible,renderNewsSummary})',context);
  const news=JSON.parse(fs.readFileSync('data/news.json')).filter(x=>x.status!=='draft').filter(api.newsDefaultVisible).sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))||String(b.published_at||'').localeCompare(String(a.published_at||'')));
  const toses=JSON.parse(fs.readFileSync('data/toses.json'));
+
+ // Featured story uses the current verified source record, never a separate summary.
+ const featured=news.find(item=>item.id==='mirolyubie-project-winner-2026'&&item.content_origin==='verified');
+ if(!featured)throw new Error('Missing published verified featured news');
+ const featuredTos=toses.find(tos=>tos.slug===featured.tos_slug);
+ if(!featuredTos)throw new Error('Missing featured news TOS');
+ const featuredHtml='<section class="section" id="verified-news"><div class="container grid"><article class="card full" data-news-id="'+esc(featured.id)+'"><div class="card-inner"><div class="meta"><span class="tag">Подтверждено источником</span><span class="tag">'+esc(featuredTos.title||featuredTos.name)+'</span>'+(featured.updated_at?'<span class="tag">Обновлено '+esc(featured.updated_at.split('-').reverse().join('.'))+'</span>':'')+'</div><h2>'+esc(featured.title)+'</h2><p>'+esc(featured.lead)+'</p><div class="card-actions"><a class="btn primary" href="/news/'+esc(featured.id)+'/">Читать новость</a><a class="btn" href="/project-check-2026/">Проверка источников</a><a class="btn" href="/tos/'+esc(featuredTos.slug)+'/">Карточка ТОС</a></div></div></article></div></section>';
+ const newsPage='news/index.html';
+ let newsHtml=fs.readFileSync(newsPage,'utf8');
+ const featuredPattern=/<section class="section" id="verified-news">[\s\S]*?<\/section>/g;
+ if((newsHtml.match(featuredPattern)||[]).length!==1)throw new Error('Expected exactly one featured news section');
+ newsHtml=newsHtml.replace(featuredPattern,()=>featuredHtml);
+ newsHtml=newsHtml.replace('победа и сумма публикуются по официальному протоколу. Начало, ход и завершение работ будут указаны только после отдельного подтверждения ТОС.','Победа в конкурсе и запрашиваемая сумма не подтверждают перечисление средств или выполнение работ. Реализация проекта требует отдельного источника.');
+ fs.writeFileSync(newsPage,newsHtml);
  const pageSize=24, totalPages=Math.max(1,Math.ceil(news.length/pageSize));
  replaceMount('news/index.html','news-feed',news.slice(0,pageSize).map(x=>api.newsCard(x,toses)).join(''));
  function pagination(page){
