@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:50:33.494Z",
+  "generated_at": "2026-12-03T19:03:23.184Z",
   "budgets": {
     "css_file_bytes": 256000,
     "js_file_bytes": 256000,
@@ -21,7 +21,7 @@
     "asset_files": 169,
     "over_budget_assets": 0,
     "total_css_bytes": 126936,
-    "total_js_bytes": 1042653,
+    "total_js_bytes": 1043325,
     "total_image_bytes": 150579,
     "total_css_over_budget": false,
     "total_js_over_budget": false

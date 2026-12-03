@@ -1,137 +1,137 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T18:50:40.630Z",
+  "generated_at": "2026-12-03T19:03:29.272Z",
   "base_url": "http://127.0.0.1:4173",
   "concurrency": 8,
   "pages_indexed": 1432,
   "pages_checked": 1432,
-  "links_discovered": 38052,
-  "internal_links_checked": 26758,
+  "links_discovered": 38227,
+  "internal_links_checked": 26815,
   "unique_internal_targets": 3264,
-  "external_links_ignored": 7134,
+  "external_links_ignored": 7159,
   "protocol_links_ignored": 41,
   "failed": 0,
   "failures": [],
   "slowest_pages": [
     {
-      "route": "/news/vk-238997964-926/index.html",
+      "route": "/chairperson/first-30-days/index.html",
       "status": 200,
-      "duration_ms": 1028,
-      "bytes": 13421
+      "duration_ms": 1034,
+      "bytes": 10359
     },
     {
       "route": "/action-routes/index.html",
       "status": 200,
-      "duration_ms": 62,
+      "duration_ms": 110,
       "bytes": 11056
     },
     {
       "route": "/chairperson/documents/index.html",
       "status": 200,
-      "duration_ms": 37,
+      "duration_ms": 85,
       "bytes": 14177
-    },
-    {
-      "route": "/chairperson/conflicts/index.html",
-      "status": 200,
-      "duration_ms": 36,
-      "bytes": 10644
-    },
-    {
-      "route": "/chairperson/first-30-days/index.html",
-      "status": 200,
-      "duration_ms": 35,
-      "bytes": 10359
     },
     {
       "route": "/chairperson/action-routes/index.html",
       "status": 200,
-      "duration_ms": 34,
+      "duration_ms": 84,
       "bytes": 18440
     },
     {
-      "route": "/campaign/index.html",
+      "route": "/chairperson/conflicts/index.html",
       "status": 200,
-      "duration_ms": 33,
-      "bytes": 11759
+      "duration_ms": 84,
+      "bytes": 10644
     },
     {
       "route": "/calendar/index.html",
       "status": 200,
-      "duration_ms": 32,
+      "duration_ms": 82,
       "bytes": 25409
+    },
+    {
+      "route": "/campaign/index.html",
+      "status": 200,
+      "duration_ms": 81,
+      "bytes": 11759
     },
     {
       "route": "/calendar/action-routes/index.html",
       "status": 200,
-      "duration_ms": 31,
+      "duration_ms": 80,
       "bytes": 18279
     },
     {
-      "route": "/documents/templates/tos-creation-checklist/index.html",
-      "status": 200,
-      "duration_ms": 19,
-      "bytes": 5777
-    },
-    {
-      "route": "/documents/templates/tos-founding-protocol/index.html",
-      "status": 200,
-      "duration_ms": 19,
-      "bytes": 6450
-    },
-    {
-      "route": "/documents/templates/tos-founding-announcement/index.html",
+      "route": "/done/result-archive-needed-ulyanovka/index.html",
       "status": 200,
       "duration_ms": 17,
-      "bytes": 5014
+      "bytes": 10573
     },
     {
-      "route": "/documents/templates/tos-charter-draft/index.html",
+      "route": "/news/vk-238997964-266/index.html",
       "status": 200,
       "duration_ms": 16,
-      "bytes": 7442
+      "bytes": 19487
     },
     {
-      "route": "/news/vk-238997964-981/index.html",
+      "route": "/chairperson/learning/index.html",
       "status": 200,
-      "duration_ms": 16,
-      "bytes": 15508
+      "duration_ms": 14,
+      "bytes": 9980
     },
     {
-      "route": "/documents/templates/resident-request-routing/index.html",
+      "route": "/chairperson/meeting/index.html",
       "status": 200,
-      "duration_ms": 15,
-      "bytes": 14573
+      "duration_ms": 14,
+      "bytes": 10629
     },
     {
-      "route": "/news/vk-238997964-979/index.html",
+      "route": "/done/result-archive-needed-znamenie/index.html",
       "status": 200,
-      "duration_ms": 15,
-      "bytes": 23178
+      "duration_ms": 14,
+      "bytes": 10610
+    },
+    {
+      "route": "/news/vk-238997964-977/index.html",
+      "status": 200,
+      "duration_ms": 14,
+      "bytes": 14020
     },
     {
       "route": "/chairperson/index.html",
       "status": 200,
-      "duration_ms": 14,
+      "duration_ms": 13,
       "bytes": 26308
     },
     {
-      "route": "/documents/templates/tos-founding-decisions/index.html",
+      "route": "/chairperson/project/index.html",
       "status": 200,
-      "duration_ms": 14,
-      "bytes": 5314
+      "duration_ms": 13,
+      "bytes": 17792
     },
     {
-      "route": "/news/vk-238997964-982/index.html",
+      "route": "/documents/templates/legal-check-before-meeting/index.html",
       "status": 200,
-      "duration_ms": 14,
-      "bytes": 16522
+      "duration_ms": 13,
+      "bytes": 15081
     },
     {
-      "route": "/news/vk-238997964-985/index.html",
+      "route": "/documents/templates/tos-start-list/index.html",
       "status": 200,
-      "duration_ms": 14,
-      "bytes": 15157
+      "duration_ms": 13,
+      "bytes": 4406
+    },
+    {
+      "route": "/done/vostochnyy-cleanups-holidays/index.html",
+      "status": 200,
+      "duration_ms": 13,
+      "bytes": 10638
+    },
+    {
+      "route": "/news/vk-238997964-275/index.html",
+      "status": 200,
+      "duration_ms": 13,
+      "bytes": 9501
     }
   ]
 }
