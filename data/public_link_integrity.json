@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T07:43:10.236Z",
+  "generated_at": "2026-12-04T16:49:19.278Z",
   "base_url": "http://127.0.0.1:4173",
   "concurrency": 8,
   "pages_indexed": 1432,
@@ -14,22 +14,34 @@
   "failures": [],
   "slowest_pages": [
     {
-      "route": "/projects/public-stand-and-ideas-kalinka/index.html",
-      "status": 200,
-      "duration_ms": 1047,
-      "bytes": 12433
-    },
-    {
       "route": "/chairperson/first-30-days/index.html",
       "status": 200,
-      "duration_ms": 1002,
+      "duration_ms": 1050,
       "bytes": 10359
+    },
+    {
+      "route": "/projects/entrance-sign-territory/index.html",
+      "status": 200,
+      "duration_ms": 1013,
+      "bytes": 11002
     },
     {
       "route": "/action-routes/index.html",
       "status": 200,
-      "duration_ms": 37,
+      "duration_ms": 40,
       "bytes": 11056
+    },
+    {
+      "route": "/news/vk-238997964-938/index.html",
+      "status": 200,
+      "duration_ms": 22,
+      "bytes": 11830
+    },
+    {
+      "route": "/chairperson/conflicts/index.html",
+      "status": 200,
+      "duration_ms": 20,
+      "bytes": 10644
     },
     {
       "route": "/chairperson/documents/index.html",
@@ -38,22 +50,46 @@
       "bytes": 14177
     },
     {
+      "route": "/news/vk-238997964-94/index.html",
+      "status": 200,
+      "duration_ms": 19,
+      "bytes": 14120
+    },
+    {
+      "route": "/news/vk-238997964-940/index.html",
+      "status": 200,
+      "duration_ms": 19,
+      "bytes": 14213
+    },
+    {
+      "route": "/calendar/action-routes/index.html",
+      "status": 200,
+      "duration_ms": 18,
+      "bytes": 18279
+    },
+    {
+      "route": "/calendar/index.html",
+      "status": 200,
+      "duration_ms": 18,
+      "bytes": 25409
+    },
+    {
       "route": "/chairperson/action-routes/index.html",
       "status": 200,
       "duration_ms": 18,
       "bytes": 18440
     },
     {
-      "route": "/chairperson/conflicts/index.html",
+      "route": "/documents/templates/project-final-report/index.html",
       "status": 200,
       "duration_ms": 18,
-      "bytes": 10644
+      "bytes": 21877
     },
     {
-      "route": "/calendar/index.html",
+      "route": "/news/vk-238997964-937/index.html",
       "status": 200,
-      "duration_ms": 16,
-      "bytes": 25409
+      "duration_ms": 18,
+      "bytes": 14582
     },
     {
       "route": "/campaign/index.html",
@@ -62,76 +98,40 @@
       "bytes": 11759
     },
     {
-      "route": "/calendar/action-routes/index.html",
-      "status": 200,
-      "duration_ms": 15,
-      "bytes": 18279
-    },
-    {
-      "route": "/news/vk-238997964-123/index.html",
-      "status": 200,
-      "duration_ms": 15,
-      "bytes": 11930
-    },
-    {
-      "route": "/news/vk-238997964-125/index.html",
-      "status": 200,
-      "duration_ms": 15,
-      "bytes": 16308
-    },
-    {
-      "route": "/news/vk-238997964-124/index.html",
+      "route": "/news/vk-238997964-27/index.html",
       "status": 200,
       "duration_ms": 14,
-      "bytes": 20938
+      "bytes": 17832
     },
     {
-      "route": "/documents/templates/project-passport/index.html",
+      "route": "/news/vk-238997964-270/index.html",
       "status": 200,
-      "duration_ms": 12,
-      "bytes": 16673
+      "duration_ms": 14,
+      "bytes": 21376
     },
     {
-      "route": "/chairperson/index.html",
+      "route": "/news/vk-238997964-939/index.html",
       "status": 200,
-      "duration_ms": 11,
-      "bytes": 26308
+      "duration_ms": 14,
+      "bytes": 15920
     },
     {
-      "route": "/documents/templates/tos-charter-draft/index.html",
+      "route": "/done/chigorak-tos-cultural-work/index.html",
       "status": 200,
-      "duration_ms": 11,
-      "bytes": 7442
+      "duration_ms": 13,
+      "bytes": 10675
     },
     {
-      "route": "/news/vk-238997964-576/index.html",
+      "route": "/news/vk-238997964-266/index.html",
       "status": 200,
-      "duration_ms": 11,
-      "bytes": 15645
+      "duration_ms": 13,
+      "bytes": 19487
     },
     {
-      "route": "/news/vk-238997964-577/index.html",
+      "route": "/news/vk-238997964-267/index.html",
       "status": 200,
-      "duration_ms": 11,
-      "bytes": 16178
-    },
-    {
-      "route": "/news/vk-238997964-578/index.html",
-      "status": 200,
-      "duration_ms": 11,
-      "bytes": 17484
-    },
-    {
-      "route": "/chairperson/news/index.html",
-      "status": 200,
-      "duration_ms": 10,
-      "bytes": 7870
-    },
-    {
-      "route": "/documents/index.html",
-      "status": 200,
-      "duration_ms": 10,
-      "bytes": 16144
+      "duration_ms": 13,
+      "bytes": 14775
     }
   ]
 }
