@@ -1,0 +1,34 @@
+name: Audit update center browser
+on:
+  pull_request:
+    branches: [release-2025-12-22]
+    paths:
+      - 'update-tos/**'
+      - 'assets/js/update-center*.js'
+      - 'assets/css/update-center.css'
+      - 'scripts/test_public_update_center.js'
+      - '.github/workflows/update-center-browser.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm install --no-save --package-lock=false playwright@1.55.0
+      - run: npx playwright install --with-deps chromium
+      - name: Test current form without external requests
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 > /tmp/update-center-server.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:4173/update-tos/ >/dev/null; then break; fi
+            sleep 1
+          done
+          node scripts/test_public_update_center.js

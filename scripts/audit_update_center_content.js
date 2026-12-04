@@ -111,6 +111,16 @@ function main() {
     errors.push('editorial export boundary must be explicit');
   }
 
+  // Keep the resident path separate from editor-only export controls.
+  const editorialTools = html.match(/<details\b[^>]*id="editorial-tools"[^>]*>[\s\S]*?<\/details>/)?.[0] || '';
+  for (const token of ['download-intake-csv', 'download-queue-csv', 'href="/publication-queue/"']) {
+    if (!editorialTools.includes(token)) errors.push('editorial disclosure missing ' + token);
+  }
+  if (/<details[^>]*\bopen\b/.test(editorialTools)) errors.push('editorial tools must start collapsed');
+  if (html.replace(editorialTools, '').includes('href="/publication-queue/"')) errors.push('editorial queue must stay in the editorial disclosure');
+  if (!html.includes('role="group" aria-label="Тип материала"') || html.includes('role="radiogroup"')) errors.push('pressed-button scenario selector must use group semantics');
+  if (!html.includes('Форма сама ничего не отправляет') || !html.includes('после отправки нажмите «Очистить»')) errors.push('resident send and shared-device draft guidance missing');
+
   requiredControls.forEach((id) => {
     if (!html.includes(`id="${id}"`)) errors.push(`missing required control #${id}`);
   });
