@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T23:45:42.801Z",
+  "generated_at": "2026-12-05T07:15:43.063Z",
   "base_url": "http://127.0.0.1:4173",
   "concurrency": 8,
   "pages_indexed": 1432,
@@ -16,50 +16,38 @@
     {
       "route": "/chairperson/first-30-days/index.html",
       "status": 200,
-      "duration_ms": 1065,
+      "duration_ms": 1059,
       "bytes": 10359
     },
     {
-      "route": "/documents/templates/tos-start-list/index.html",
+      "route": "/news/vk-238997964-832/index.html",
       "status": 200,
-      "duration_ms": 1053,
-      "bytes": 4406
+      "duration_ms": 1034,
+      "bytes": 12335
     },
     {
       "route": "/action-routes/index.html",
       "status": 200,
-      "duration_ms": 54,
+      "duration_ms": 45,
       "bytes": 11056
     },
     {
-      "route": "/calendar/index.html",
+      "route": "/chairperson/conflicts/index.html",
       "status": 200,
-      "duration_ms": 28,
-      "bytes": 25409
+      "duration_ms": 24,
+      "bytes": 10644
     },
     {
       "route": "/calendar/action-routes/index.html",
       "status": 200,
-      "duration_ms": 27,
+      "duration_ms": 23,
       "bytes": 18279
     },
     {
       "route": "/campaign/index.html",
       "status": 200,
-      "duration_ms": 27,
+      "duration_ms": 22,
       "bytes": 11759
-    },
-    {
-      "route": "/documents/templates/tos-charter-draft/index.html",
-      "status": 200,
-      "duration_ms": 24,
-      "bytes": 7442
-    },
-    {
-      "route": "/chairperson/conflicts/index.html",
-      "status": 200,
-      "duration_ms": 23,
-      "bytes": 10644
     },
     {
       "route": "/chairperson/documents/index.html",
@@ -68,70 +56,82 @@
       "bytes": 14177
     },
     {
-      "route": "/documents/templates/tos-founding-announcement/index.html",
+      "route": "/calendar/index.html",
       "status": 200,
-      "duration_ms": 21,
-      "bytes": 5014
+      "duration_ms": 19,
+      "bytes": 25409
     },
     {
       "route": "/chairperson/action-routes/index.html",
       "status": 200,
-      "duration_ms": 20,
+      "duration_ms": 19,
       "bytes": 18440
     },
     {
-      "route": "/documents/templates/tos-creation-kit/index.html",
+      "route": "/news/vk-238997964-276/index.html",
       "status": 200,
-      "duration_ms": 20,
-      "bytes": 8457
+      "duration_ms": 18,
+      "bytes": 20098
     },
     {
-      "route": "/documents/templates/tos-creation-checklist/index.html",
+      "route": "/chairperson/index.html",
       "status": 200,
-      "duration_ms": 19,
-      "bytes": 5777
+      "duration_ms": 16,
+      "bytes": 26308
     },
     {
-      "route": "/documents/templates/tos-founding-decisions/index.html",
+      "route": "/news/vk-238997964-464/index.html",
       "status": 200,
-      "duration_ms": 19,
-      "bytes": 5314
+      "duration_ms": 16,
+      "bytes": 17042
     },
     {
-      "route": "/documents/templates/tos-founding-protocol/index.html",
+      "route": "/news/vk-238997964-277/index.html",
       "status": 200,
-      "duration_ms": 19,
-      "bytes": 6450
+      "duration_ms": 15,
+      "bytes": 15579
     },
     {
-      "route": "/chairperson/learning/index.html",
+      "route": "/news/vk-238997964-280/index.html",
       "status": 200,
-      "duration_ms": 13,
-      "bytes": 9980
+      "duration_ms": 15,
+      "bytes": 20992
     },
     {
-      "route": "/news/vk-238997964-972/index.html",
+      "route": "/news/vk-238997964-914/index.html",
       "status": 200,
-      "duration_ms": 13,
-      "bytes": 18307
+      "duration_ms": 15,
+      "bytes": 14482
     },
     {
-      "route": "/news/vk-238997964-973/index.html",
+      "route": "/news/vk-238997964-27/index.html",
       "status": 200,
-      "duration_ms": 13,
-      "bytes": 20976
+      "duration_ms": 14,
+      "bytes": 17832
     },
     {
-      "route": "/news/vk-238997964-974/index.html",
+      "route": "/news/vk-238997964-279/index.html",
       "status": 200,
-      "duration_ms": 13,
-      "bytes": 14923
+      "duration_ms": 14,
+      "bytes": 16208
     },
     {
-      "route": "/chairperson/project/index.html",
+      "route": "/news/vk-238997964-28/index.html",
       "status": 200,
-      "duration_ms": 12,
-      "bytes": 17792
+      "duration_ms": 14,
+      "bytes": 11874
+    },
+    {
+      "route": "/news/vk-238997964-471/index.html",
+      "status": 200,
+      "duration_ms": 14,
+      "bytes": 9860
+    },
+    {
+      "route": "/news/vk-238997964-472/index.html",
+      "status": 200,
+      "duration_ms": 14,
+      "bytes": 13186
     }
   ]
 }
